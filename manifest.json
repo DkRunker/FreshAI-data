@@ -1,0 +1,1546 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-03T22:27:01.336770Z",
+  "packs": [
+    {
+      "id": "AR",
+      "kind": "country",
+      "parent": "Cfa-S",
+      "version": "ee69c0cf12169d46",
+      "schemaVersion": 1,
+      "url": "AR.db.gz",
+      "sha256": "b268096518db629e6f182f95ed11dcd21dad14c8d8f2b1a950365694dcb4f096",
+      "size": 22617,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "AR-CU",
+      "kind": "region",
+      "parent": "AR",
+      "version": "7fe704d0f1aaec57",
+      "schemaVersion": 1,
+      "url": "AR-CU.db.gz",
+      "sha256": "4804a88fa0a883952f88f2210bc92e8f88d03a36d85143d464f98d508faf4980",
+      "size": 21696,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "AR-NE",
+      "kind": "region",
+      "parent": "AR",
+      "version": "197a72337a0bbef6",
+      "schemaVersion": 1,
+      "url": "AR-NE.db.gz",
+      "sha256": "4c0f176d451e911fad1b81a27b7cb4e1bd7c86c1a16c5be60eb2d55184696e18",
+      "size": 22626,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "AR-NO",
+      "kind": "region",
+      "parent": "AR",
+      "version": "09e1f3f224a8f9bb",
+      "schemaVersion": 1,
+      "url": "AR-NO.db.gz",
+      "sha256": "9c889b0218788ddea7ff3737d43ae3cd48fc0acf118c1c21616d10d57df39f28",
+      "size": 21706,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "AR-PA",
+      "kind": "region",
+      "parent": "AR",
+      "version": "d24add701bd47d36",
+      "schemaVersion": 1,
+      "url": "AR-PA.db.gz",
+      "sha256": "851240353dfde6ec821f7acfe7b3124555eec7d46b5b0adf14589ae1981c0106",
+      "size": 22633,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "AR-PT",
+      "kind": "region",
+      "parent": "AR",
+      "version": "0a7c37b7944561ec",
+      "schemaVersion": 1,
+      "url": "AR-PT.db.gz",
+      "sha256": "f9beaac584d97d1e0c28a7dbef6632fda57c0e8ab563774afa95cb6919dd6a44",
+      "size": 21669,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "AU",
+      "kind": "country",
+      "parent": "Cfa-S",
+      "version": "15e5171c2c9ff468",
+      "schemaVersion": 1,
+      "url": "AU.db.gz",
+      "sha256": "4c568054240ce79efbc5980bb7057647eae17e2ea4e6b072d1a6c22e10f9c2ef",
+      "size": 22617,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "AU-ACT",
+      "kind": "region",
+      "parent": "AU",
+      "version": "91b2aac7c5810b08",
+      "schemaVersion": 1,
+      "url": "AU-ACT.db.gz",
+      "sha256": "547a8d7d1758460c8a934dd1e62e10a145a0b882715f879aa54782899d40173a",
+      "size": 22974,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "AU-NSW",
+      "kind": "region",
+      "parent": "AU",
+      "version": "0f695c06932261bc",
+      "schemaVersion": 1,
+      "url": "AU-NSW.db.gz",
+      "sha256": "84cd4b9e9b64eace01aeedfc1f78056907c6cf4a910433622aeb4cba3ee28006",
+      "size": 22644,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "AU-NT",
+      "kind": "region",
+      "parent": "AU",
+      "version": "c30e10aa4534c27a",
+      "schemaVersion": 1,
+      "url": "AU-NT.db.gz",
+      "sha256": "23009866007cb4e0cf71858f4a20800a8fade64986c5645cbc0cf012478a356d",
+      "size": 20516,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "AU-QLD",
+      "kind": "region",
+      "parent": "AU",
+      "version": "8e99d1683082543e",
+      "schemaVersion": 1,
+      "url": "AU-QLD.db.gz",
+      "sha256": "259a612b6384bdb739717cd5e2211963a47dc9ffbd249536ace9198f21847fd4",
+      "size": 24656,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "AU-SA",
+      "kind": "region",
+      "parent": "AU",
+      "version": "574f9b01f0afd1c1",
+      "schemaVersion": 1,
+      "url": "AU-SA.db.gz",
+      "sha256": "fcd4c833bb9a81fdb6a962fbd8f5e5d473065027793ae473ac3fc656c5022dd3",
+      "size": 24482,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "AU-TAS",
+      "kind": "region",
+      "parent": "AU",
+      "version": "e39a870a6e21f45c",
+      "schemaVersion": 1,
+      "url": "AU-TAS.db.gz",
+      "sha256": "9f9ac4ccb5ad6394c95f086ca304577dc8c524cf69489e0ad0cb3516a7c7f4c3",
+      "size": 22944,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "AU-VIC",
+      "kind": "region",
+      "parent": "AU",
+      "version": "a8d33418312baee1",
+      "schemaVersion": 1,
+      "url": "AU-VIC.db.gz",
+      "sha256": "3092628d3be00da9e5a605e64431f5c27ab865c80ecac3ef0d20c03f35531e40",
+      "size": 22944,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "AU-WA",
+      "kind": "region",
+      "parent": "AU",
+      "version": "14b6915233c4fa91",
+      "schemaVersion": 1,
+      "url": "AU-WA.db.gz",
+      "sha256": "f581880a92178fa818952d689869d032b4e7ba5d9d9798c587b297995f462713",
+      "size": 24486,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "Af-N",
+      "kind": "climate",
+      "parent": null,
+      "version": "800bface2ad63f91",
+      "schemaVersion": 1,
+      "url": "Af-N.db.gz",
+      "sha256": "8160aabf19522612c925e2e48de88e693603440ab006b31e8a89bcbab789b60b",
+      "size": 17396,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "Af-S",
+      "kind": "climate",
+      "parent": null,
+      "version": "201dcbe1a570b07b",
+      "schemaVersion": 1,
+      "url": "Af-S.db.gz",
+      "sha256": "05640ceeef6ebba2ae39ac74b4e54dbd8ccd4de9db505724cb6058b6337cb32f",
+      "size": 17272,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "Aw-N",
+      "kind": "climate",
+      "parent": null,
+      "version": "4f5daebb82aad3c6",
+      "schemaVersion": 1,
+      "url": "Aw-N.db.gz",
+      "sha256": "a096b88b572bdd7c9a057dc6b189f169ba3265d77755be64ed29c94c48bca11b",
+      "size": 20985,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "Aw-S",
+      "kind": "climate",
+      "parent": null,
+      "version": "bc27d26dd71dceb2",
+      "schemaVersion": 1,
+      "url": "Aw-S.db.gz",
+      "sha256": "fe0bfec3737cf9a9acbba77471eedab09f2d24f54f46276012ef73799c4eef47",
+      "size": 20533,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "BR",
+      "kind": "country",
+      "parent": "Aw-S",
+      "version": "4f0f873a63af926c",
+      "schemaVersion": 1,
+      "url": "BR.db.gz",
+      "sha256": "736d5e0f73c4ad4ba4957a90c0d0886c39e4c55f71b0ba9bd3afa459375b57bb",
+      "size": 20499,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "BR-CO",
+      "kind": "region",
+      "parent": "BR",
+      "version": "f4050f03f5100a50",
+      "schemaVersion": 1,
+      "url": "BR-CO.db.gz",
+      "sha256": "60e5f6ccf1ddfcaf146ecc5623297669558ba95dc26482056d870afe7946b09a",
+      "size": 20512,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "BR-N",
+      "kind": "region",
+      "parent": "BR",
+      "version": "3aaff74801c8e870",
+      "schemaVersion": 1,
+      "url": "BR-N.db.gz",
+      "sha256": "c94f53083f33238fe962f70bf209d43b89cd650f7a00e2066da916477c8d3d31",
+      "size": 17232,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "BR-NE",
+      "kind": "region",
+      "parent": "BR",
+      "version": "31fa32a174d63444",
+      "schemaVersion": 1,
+      "url": "BR-NE.db.gz",
+      "sha256": "2009a64464031b4d3e9c114e19502838c7b87193f0f6ec480d1f13a4a38742a9",
+      "size": 20511,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "BR-S",
+      "kind": "region",
+      "parent": "BR",
+      "version": "0dcf88e3af197805",
+      "schemaVersion": 1,
+      "url": "BR-S.db.gz",
+      "sha256": "5077c8a50bdd224321e9a6805cccec838102af2b746bb2c3f73df803740e4147",
+      "size": 24888,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "BR-SE",
+      "kind": "region",
+      "parent": "BR",
+      "version": "a3dd165feb9ea68b",
+      "schemaVersion": 1,
+      "url": "BR-SE.db.gz",
+      "sha256": "def8f7223a81468aa0dfa0500218c12ca3d9d7236f8471ca466919fe9d2e5762",
+      "size": 24863,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "BS-N",
+      "kind": "climate",
+      "parent": null,
+      "version": "afbbc1f5242eee72",
+      "schemaVersion": 1,
+      "url": "BS-N.db.gz",
+      "sha256": "b03ecfe2c8060bfee464420bc8bb8206b9fad176ed1917f7c7ee4f543a6a10dd",
+      "size": 24098,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "BS-S",
+      "kind": "climate",
+      "parent": null,
+      "version": "98a060941e3e8f50",
+      "schemaVersion": 1,
+      "url": "BS-S.db.gz",
+      "sha256": "d4dc45924f82a16349e562b08e5731304c16241aa9af6e13c8804201a2b38051",
+      "size": 21736,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "BW-N",
+      "kind": "climate",
+      "parent": null,
+      "version": "885f02747eb014b2",
+      "schemaVersion": 1,
+      "url": "BW-N.db.gz",
+      "sha256": "c8c1af314ade855d2312b1e1c32eb5591b3cd025ac215272ae79562f6f9f9f04",
+      "size": 22067,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "BW-S",
+      "kind": "climate",
+      "parent": null,
+      "version": "3fa21a705b649d0e",
+      "schemaVersion": 1,
+      "url": "BW-S.db.gz",
+      "sha256": "040c8e8d60291a8438f42d81e3a4e0c76c5dcd67c75e37ec9791bba2075ffdf4",
+      "size": 20126,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "CA",
+      "kind": "country",
+      "parent": "Dfb-N",
+      "version": "d93c81a421951a1a",
+      "schemaVersion": 1,
+      "url": "CA.db.gz",
+      "sha256": "47f56ec4a1070be77bb83ec3b1cfbd65e81633f85eefec033b50ef9b5e8b164b",
+      "size": 21553,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "CA-AT",
+      "kind": "region",
+      "parent": "CA",
+      "version": "57c9d8cdcb7a5d07",
+      "schemaVersion": 1,
+      "url": "CA-AT.db.gz",
+      "sha256": "963bd98ad7611770e60819e8296e6960e6faa35166852e00a5030551769a3d46",
+      "size": 21566,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "CA-BC",
+      "kind": "region",
+      "parent": "CA",
+      "version": "20aa07489baf513d",
+      "schemaVersion": 1,
+      "url": "CA-BC.db.gz",
+      "sha256": "7939afc3dbfb68e80f6527a8fc61a3638c0ab9dc950eaff73944f695aef7f647",
+      "size": 23578,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "CA-CE",
+      "kind": "region",
+      "parent": "CA",
+      "version": "8ad0afe6c545232c",
+      "schemaVersion": 1,
+      "url": "CA-CE.db.gz",
+      "sha256": "8c002c7d6633c294023516ececc780d68c71f8472b4189e7699f08c05dd85d33",
+      "size": 21562,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "CA-NO",
+      "kind": "region",
+      "parent": "CA",
+      "version": "204d34680b6ba319",
+      "schemaVersion": 1,
+      "url": "CA-NO.db.gz",
+      "sha256": "4b45ebd0e195b9035db7d0cf231d9d93fdc98b48855ac8f6fe8539cb6b33bd7d",
+      "size": 18377,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "CA-PR",
+      "kind": "region",
+      "parent": "CA",
+      "version": "fdfa73e816456035",
+      "schemaVersion": 1,
+      "url": "CA-PR.db.gz",
+      "sha256": "84638fa74636c7ebc18b32f7eaab9b50ea80c549997ff75215eebb56152371bd",
+      "size": 21558,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "CN",
+      "kind": "country",
+      "parent": "Cfa-N",
+      "version": "462964047994e2e8",
+      "schemaVersion": 1,
+      "url": "CN.db.gz",
+      "sha256": "9791abf5fcad699182676cdc9f263d39b604bf45c5dac15196f44ebae5eea774",
+      "size": 25133,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "CN-E",
+      "kind": "region",
+      "parent": "CN",
+      "version": "402e66c05517661e",
+      "schemaVersion": 1,
+      "url": "CN-E.db.gz",
+      "sha256": "6980f856fd5983e8f8805e01fcd1f1a6b6a9f606aa8500a580f56f2085ac97a4",
+      "size": 25140,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "CN-N",
+      "kind": "region",
+      "parent": "CN",
+      "version": "5fffb7f4c2f49357",
+      "schemaVersion": 1,
+      "url": "CN-N.db.gz",
+      "sha256": "8e86a64b347f0f924e4f0a3f3fb13830960ded5cf3360551c7e61ec177327cb0",
+      "size": 22828,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "CN-NE",
+      "kind": "region",
+      "parent": "CN",
+      "version": "2510ef24c99fec2d",
+      "schemaVersion": 1,
+      "url": "CN-NE.db.gz",
+      "sha256": "eeb51b93fa7694257b1d6a7cc03d689c5c73640f5802bfa203e2bb18cbf2e970",
+      "size": 21766,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "CN-NW",
+      "kind": "region",
+      "parent": "CN",
+      "version": "6cfec10742a0d227",
+      "schemaVersion": 1,
+      "url": "CN-NW.db.gz",
+      "sha256": "8c6617ed37ecb91c5ef2f5e4ab03f22e1f70aec23a9d0e6792ddc48f96065941",
+      "size": 24233,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "CN-SC",
+      "kind": "region",
+      "parent": "CN",
+      "version": "5f8b969f5411dd43",
+      "schemaVersion": 1,
+      "url": "CN-SC.db.gz",
+      "sha256": "271ba4157be3505278d7f66e482b10c416d2e01bdfbc6c571f64ae47511099df",
+      "size": 25299,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "CN-SW",
+      "kind": "region",
+      "parent": "CN",
+      "version": "f8c148314080a14e",
+      "schemaVersion": 1,
+      "url": "CN-SW.db.gz",
+      "sha256": "9c10b5815d836f5d6f0f5bd5d442d6e77a7ad904e3c8425129e3c75d7d79d853",
+      "size": 25149,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "CO",
+      "kind": "country",
+      "parent": "Aw-N",
+      "version": "6c7a6ff4018acf48",
+      "schemaVersion": 1,
+      "url": "CO.db.gz",
+      "sha256": "8563b87441aca2b60a532d2946c8d593513de2e0e2977730d883f0c5d5b7074f",
+      "size": 20952,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "CO-AN",
+      "kind": "region",
+      "parent": "CO",
+      "version": "5c7f110ed9f56fe0",
+      "schemaVersion": 1,
+      "url": "CO-AN.db.gz",
+      "sha256": "da654003d8b1f71d85e4d46f6151db67ddb7bf5538adb9a2063e33319cb18a03",
+      "size": 17570,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "CO-LL",
+      "kind": "region",
+      "parent": "CO",
+      "version": "0a965fc4d97966e0",
+      "schemaVersion": 1,
+      "url": "CO-LL.db.gz",
+      "sha256": "e27e1fac07208a50e9a646fed38ec055c4c84edc57a7486f07ffda5cc029ba1b",
+      "size": 20965,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "Cfa-N",
+      "kind": "climate",
+      "parent": null,
+      "version": "9a2e08bbe5c8e7bc",
+      "schemaVersion": 1,
+      "url": "Cfa-N.db.gz",
+      "sha256": "1a8df19b6b334b95fb194dc89d982da3c513f93aaee10975ab9aac3bb0d7ce6e",
+      "size": 25176,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "Cfa-S",
+      "kind": "climate",
+      "parent": null,
+      "version": "9ff4135c8730b298",
+      "schemaVersion": 1,
+      "url": "Cfa-S.db.gz",
+      "sha256": "143cfdc8507cd47c89e206535fb5dacd032786bb2b5a22fbb494b51ab7e6fe3e",
+      "size": 22657,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "Cfb-N",
+      "kind": "climate",
+      "parent": null,
+      "version": "f6dfde68392dc90c",
+      "schemaVersion": 1,
+      "url": "Cfb-N.db.gz",
+      "sha256": "1a6cca27883d52a7c1302fb5f024957f378971bac07abb6e34f112ce97113d33",
+      "size": 23589,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "Cfb-S",
+      "kind": "climate",
+      "parent": null,
+      "version": "827c00440cd6a6c7",
+      "schemaVersion": 1,
+      "url": "Cfb-S.db.gz",
+      "sha256": "cdde143654e79e17354d1130d89ce7b0317cc68dd0bd813fee4ac1054223e498",
+      "size": 22967,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "Csa-N",
+      "kind": "climate",
+      "parent": null,
+      "version": "ba71dbd87683c033",
+      "schemaVersion": 1,
+      "url": "Csa-N.db.gz",
+      "sha256": "d6cd4c094b938cbbfb5b27ebdcae0fd9e2b31a2edb1fe6165881bc62fcffbf10",
+      "size": 25181,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "Csa-S",
+      "kind": "climate",
+      "parent": null,
+      "version": "bcbeb5c1d744d2c7",
+      "schemaVersion": 1,
+      "url": "Csa-S.db.gz",
+      "sha256": "95f94cd76b1aa655b65dffd6a9431d1202c3dd561f107459f49e48f57e6cf22a",
+      "size": 24516,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "Csb-N",
+      "kind": "climate",
+      "parent": null,
+      "version": "57ee98acaad59443",
+      "schemaVersion": 1,
+      "url": "Csb-N.db.gz",
+      "sha256": "a28ea0a2df0d309adb9daec5edc34358a64087e7417efd625e12c4fa0153ab6a",
+      "size": 24764,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "Csb-S",
+      "kind": "climate",
+      "parent": null,
+      "version": "9f12c806cf185345",
+      "schemaVersion": 1,
+      "url": "Csb-S.db.gz",
+      "sha256": "90469a177069d595eaffb425a76c0ba5dfe7572162fc2b24b308a3320714547d",
+      "size": 22545,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "DE",
+      "kind": "country",
+      "parent": "Cfb-N",
+      "version": "f6080e72a7ab6219",
+      "schemaVersion": 1,
+      "url": "DE.db.gz",
+      "sha256": "69659555aebb9b4657feb2d44e21dd7585dd102a9faf51c9386fd8d6989cae5f",
+      "size": 23567,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "Dfa-N",
+      "kind": "climate",
+      "parent": null,
+      "version": "fc0ad69983cf4a9a",
+      "schemaVersion": 1,
+      "url": "Dfa-N.db.gz",
+      "sha256": "2bb66d16a2ab2404f11eb5776335f3c1078cfc29f4a1cb3e50257cbc6b6371d5",
+      "size": 22872,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "Dfa-S",
+      "kind": "climate",
+      "parent": null,
+      "version": "d853ddf79ab85786",
+      "schemaVersion": 1,
+      "url": "Dfa-S.db.gz",
+      "sha256": "daabb9590549781cf6c8d752fa11a60a69f411501469fc789d1def71b6d4d79f",
+      "size": 20544,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "Dfb-N",
+      "kind": "climate",
+      "parent": null,
+      "version": "1cf0434e8b34835d",
+      "schemaVersion": 1,
+      "url": "Dfb-N.db.gz",
+      "sha256": "ab8759d760a1519db0a587f78c836ae787d4297d488ed40f5005dd32cecb38b7",
+      "size": 21603,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "Dfb-S",
+      "kind": "climate",
+      "parent": null,
+      "version": "e8e882198e01ea0d",
+      "schemaVersion": 1,
+      "url": "Dfb-S.db.gz",
+      "sha256": "748a4433386124896cb84c9497eabc2cfd0bbe037562c04993066bf641462352",
+      "size": 19439,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "Dfc-N",
+      "kind": "climate",
+      "parent": null,
+      "version": "311e22687fee0f55",
+      "schemaVersion": 1,
+      "url": "Dfc-N.db.gz",
+      "sha256": "ffcebc0175568108209979a81757ed89660d23727b73ad40aaa6307de4ff939d",
+      "size": 16504,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "Dfc-S",
+      "kind": "climate",
+      "parent": null,
+      "version": "919de47b3915b1fe",
+      "schemaVersion": 1,
+      "url": "Dfc-S.db.gz",
+      "sha256": "997ceb1ffced3a04a9ebb8831a401a272166d490c4c952d6b398e7e8b4becebc",
+      "size": 16377,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "ES",
+      "kind": "country",
+      "parent": "Csa-N",
+      "version": "6f36769f6ede57a3",
+      "schemaVersion": 1,
+      "url": "ES.db.gz",
+      "sha256": "45dc653233f834943ee47443ce3533bab2d8fd7ffae7b4b8b37960036495f79b",
+      "size": 25126,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "ES-AN",
+      "kind": "region",
+      "parent": "ES",
+      "version": "e0901df05d97ee57",
+      "schemaVersion": 1,
+      "url": "ES-AN.db.gz",
+      "sha256": "8b24317d44f860f33bb0e774f45f1c83a6c6a526454c17ef49c7a3131e31d73a",
+      "size": 25138,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "ES-AR",
+      "kind": "region",
+      "parent": "ES",
+      "version": "c0c4935a712fd5ce",
+      "schemaVersion": 1,
+      "url": "ES-AR.db.gz",
+      "sha256": "9c7ba9a3890f54becfbcefee6c30f06a302d3bd3e8aa3b656e5f0498bc00092f",
+      "size": 24256,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "ES-AS",
+      "kind": "region",
+      "parent": "ES",
+      "version": "b5accb05e6418c5a",
+      "schemaVersion": 1,
+      "url": "ES-AS.db.gz",
+      "sha256": "d414d7bd262b8967e44adf868b6ead8bbc88cf1b8646fe1461bad8f439d48165",
+      "size": 25905,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "ES-CB",
+      "kind": "region",
+      "parent": "ES",
+      "version": "e06701fc39da88bc",
+      "schemaVersion": 1,
+      "url": "ES-CB.db.gz",
+      "sha256": "4aa182b031186e1f16680d9dc4db1f89fc3fc8da6b421ea05bcf61dd9af231ba",
+      "size": 25905,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "ES-CE",
+      "kind": "region",
+      "parent": "ES",
+      "version": "6df6da61784274b4",
+      "schemaVersion": 1,
+      "url": "ES-CE.db.gz",
+      "sha256": "29cc82b9d73b35a73128317f7170ac57dc80ed02345bbc49dfffa25b4a469cf7",
+      "size": 25128,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "ES-CL",
+      "kind": "region",
+      "parent": "ES",
+      "version": "47981df8a06077c6",
+      "schemaVersion": 1,
+      "url": "ES-CL.db.gz",
+      "sha256": "187fccc44da5c3bea32db4eed4c7dc82e567e0e305b0cb855483cfd9dcc0a6df",
+      "size": 24249,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "ES-CM",
+      "kind": "region",
+      "parent": "ES",
+      "version": "a38f923d7ef50a0b",
+      "schemaVersion": 1,
+      "url": "ES-CM.db.gz",
+      "sha256": "dabf37dfc2b0995aeeb85602208797fd2db5a4d97862d786e6e281a651320937",
+      "size": 24267,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "ES-CN",
+      "kind": "region",
+      "parent": "ES",
+      "version": "f33b5063ddd5d14f",
+      "schemaVersion": 1,
+      "url": "ES-CN.db.gz",
+      "sha256": "759d48e832ee223ae4c2c9703d8baf5a257484b2eea95183970a5b820f6c275d",
+      "size": 23458,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "ES-CT",
+      "kind": "region",
+      "parent": "ES",
+      "version": "456be7e54fe751a7",
+      "schemaVersion": 1,
+      "url": "ES-CT.db.gz",
+      "sha256": "a3d1177f974d634df21094a56a87d01699e34d77828bfe3a9f1211a148a9d3a0",
+      "size": 25136,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "ES-EX",
+      "kind": "region",
+      "parent": "ES",
+      "version": "8a7aae5e8de34095",
+      "schemaVersion": 1,
+      "url": "ES-EX.db.gz",
+      "sha256": "ec1fc9d867ae1a02b319a0a1ed05208d42fa42766b8fdc2d986b6f017d192a9b",
+      "size": 25134,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "ES-GA",
+      "kind": "region",
+      "parent": "ES",
+      "version": "8994d445477ba49e",
+      "schemaVersion": 1,
+      "url": "ES-GA.db.gz",
+      "sha256": "1cfecc6bcf8816fb8677c502f642511d97fa292ca94b5259a4aeb9d3124fb550",
+      "size": 25922,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "ES-IB",
+      "kind": "region",
+      "parent": "ES",
+      "version": "94329c0d1e567aef",
+      "schemaVersion": 1,
+      "url": "ES-IB.db.gz",
+      "sha256": "0c985686d64f5a49946c1ee537b01b562a80b02304c2110c123c5c029bf190fe",
+      "size": 25145,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "ES-MC",
+      "kind": "region",
+      "parent": "ES",
+      "version": "8f07e5cc21c70afb",
+      "schemaVersion": 1,
+      "url": "ES-MC.db.gz",
+      "sha256": "9f54a056a4c1543288fdc16a80c4d59f4bb543c68a756915ab14f912455f08cd",
+      "size": 25147,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "ES-MD",
+      "kind": "region",
+      "parent": "ES",
+      "version": "b9e151dbc3bc49e1",
+      "schemaVersion": 1,
+      "url": "ES-MD.db.gz",
+      "sha256": "90eb0be972056f8fe221e1b12f29dc2f93ff4d2c1b67be3dc8177ccedb16f468",
+      "size": 25151,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "ES-ML",
+      "kind": "region",
+      "parent": "ES",
+      "version": "17efe128baa29f46",
+      "schemaVersion": 1,
+      "url": "ES-ML.db.gz",
+      "sha256": "a2ff05929e0811444e14177e95c502e52b0857c91ebfa0e934c803fb2689b936",
+      "size": 25129,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "ES-NC",
+      "kind": "region",
+      "parent": "ES",
+      "version": "5e72579dd71d0174",
+      "schemaVersion": 1,
+      "url": "ES-NC.db.gz",
+      "sha256": "56481afe83a68567bb83e0755ac1158b34dbdbc4c5da797392e541dc5d86a2d1",
+      "size": 25905,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "ES-PV",
+      "kind": "region",
+      "parent": "ES",
+      "version": "105cb0b300ecf034",
+      "schemaVersion": 1,
+      "url": "ES-PV.db.gz",
+      "sha256": "e2cab1e01250c9df4b5b5a8fe0083bf4ce6da6353a068367813a6f9eb6ac8b3e",
+      "size": 25918,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "ES-RI",
+      "kind": "region",
+      "parent": "ES",
+      "version": "20087cbf8acceba5",
+      "schemaVersion": 1,
+      "url": "ES-RI.db.gz",
+      "sha256": "7180fb91ee45ecaefbdc17d777c390afa9b54ad2f1aaadb3138d8f97ccd2e49b",
+      "size": 24253,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "ES-VC",
+      "kind": "region",
+      "parent": "ES",
+      "version": "97a7c96e9ea967a3",
+      "schemaVersion": 1,
+      "url": "ES-VC.db.gz",
+      "sha256": "b921089fe72741b4f924f03e01eaf4f9a33b092ab5f942968acbb28aef350668",
+      "size": 25337,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "ET-N",
+      "kind": "climate",
+      "parent": null,
+      "version": "6cf9357ce95d4bfd",
+      "schemaVersion": 1,
+      "url": "ET-N.db.gz",
+      "sha256": "05e722e453ef7406828e96ab391179a426f044cb924d5f0207e2576cbf6af9a8",
+      "size": 15586,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "ET-S",
+      "kind": "climate",
+      "parent": null,
+      "version": "6e6dd39a18019af9",
+      "schemaVersion": 1,
+      "url": "ET-S.db.gz",
+      "sha256": "26d9717c1d34df96333095e43f3ae000add5ddf77f1032144d6221aeac9f4052",
+      "size": 15584,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "FR",
+      "kind": "country",
+      "parent": "Cfb-N",
+      "version": "6fd41c4d1c4ecc90",
+      "schemaVersion": 1,
+      "url": "FR.db.gz",
+      "sha256": "14a37bfed9cac7f1df14f579aac8cc6de1898dfd1a03b48de654773f0fd9fc39",
+      "size": 23761,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "FR-N",
+      "kind": "region",
+      "parent": "FR",
+      "version": "642ba93f844161da",
+      "schemaVersion": 1,
+      "url": "FR-N.db.gz",
+      "sha256": "72557b61deb5677c2602d83e3793eeadb20c9b3b2f9035165f3ce5d1e99519f4",
+      "size": 23786,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "FR-SE",
+      "kind": "region",
+      "parent": "FR",
+      "version": "2078fa4c29d8a189",
+      "schemaVersion": 1,
+      "url": "FR-SE.db.gz",
+      "sha256": "dfbee1f8ce589b014a9b62b16c19bb4af06a615a4acc3c51b73ea7d27b776895",
+      "size": 26950,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "GB",
+      "kind": "country",
+      "parent": "Cfb-N",
+      "version": "1adfc34f1483267e",
+      "schemaVersion": 1,
+      "url": "GB.db.gz",
+      "sha256": "30cccbbdf0e2039a0e2b0c598ec889c9dccbe95d6179821637e84c49dcb67d0f",
+      "size": 23578,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "GR",
+      "kind": "country",
+      "parent": "Csa-N",
+      "version": "9e6e77e7039d7dbb",
+      "schemaVersion": 1,
+      "url": "GR.db.gz",
+      "sha256": "e6f23fdc46162f0c3fd9e667452ab70b21bccf787fa89b7a856cd9647366232b",
+      "size": 25124,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "IT",
+      "kind": "country",
+      "parent": "Cfa-N",
+      "version": "bcda6d17b18776ec",
+      "schemaVersion": 1,
+      "url": "IT.db.gz",
+      "sha256": "9fb588c98d6b94ca7e18c32154d70a1996203fa4b2594d2a5b02dd06bbc5fa98",
+      "size": 25590,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "IT-N",
+      "kind": "region",
+      "parent": "IT",
+      "version": "3c060ae6bbf30d4d",
+      "schemaVersion": 1,
+      "url": "IT-N.db.gz",
+      "sha256": "795cc39486624cb31365de81285c9272cea35e8f9f98baee4cadfb23fd567b79",
+      "size": 25604,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "IT-S",
+      "kind": "region",
+      "parent": "IT",
+      "version": "21591925785c10c9",
+      "schemaVersion": 1,
+      "url": "IT-S.db.gz",
+      "sha256": "8fc4048edee28368894a4f619213bc612c9a51e0ae18c6b4635a7e16c909ab25",
+      "size": 25257,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "JP",
+      "kind": "country",
+      "parent": "Cfa-N",
+      "version": "ce8c846ca8bb01d0",
+      "schemaVersion": 1,
+      "url": "JP.db.gz",
+      "sha256": "b4865b70902fee0ed32eabe15f4476f2fe80c3f7b7511002b0991bd9037e2191",
+      "size": 25358,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "JP-HK",
+      "kind": "region",
+      "parent": "JP",
+      "version": "29d5f158ec7cd250",
+      "schemaVersion": 1,
+      "url": "JP-HK.db.gz",
+      "sha256": "699d246acf6dcaa6910b6ecea9dc3ae2c284703a15ec3ee6fd5c65f8e80470f7",
+      "size": 22396,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "JP-HO",
+      "kind": "region",
+      "parent": "JP",
+      "version": "9dd7c877d10436db",
+      "schemaVersion": 1,
+      "url": "JP-HO.db.gz",
+      "sha256": "b4d6f04447ed7ebde1d5d4786864b40368bda6e3fe62d5a7638959f872a7d49e",
+      "size": 25400,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "KR",
+      "kind": "country",
+      "parent": "Dfa-N",
+      "version": "413d8a75ace5007c",
+      "schemaVersion": 1,
+      "url": "KR.db.gz",
+      "sha256": "a3029e495bee860bc146cd1cca02718b65080b327e991ef6f8e45466ae7fe031",
+      "size": 23495,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "MX",
+      "kind": "country",
+      "parent": "Cfb-N",
+      "version": "e0ab2bde50948cb3",
+      "schemaVersion": 1,
+      "url": "MX.db.gz",
+      "sha256": "77c5e8ba7d2ee8148dc4e2c1d609a8863e3da091509b878dd7b7c7efc6f525b0",
+      "size": 25556,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "MX-CE",
+      "kind": "region",
+      "parent": "MX",
+      "version": "26da695629bae04c",
+      "schemaVersion": 1,
+      "url": "MX-CE.db.gz",
+      "sha256": "91e82a8c595bb8495b4d841b42da9fc1b1d2c0ef0ad375b7963fec6da8815d72",
+      "size": 25552,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "MX-NO",
+      "kind": "region",
+      "parent": "MX",
+      "version": "d10247b440c0c6c6",
+      "schemaVersion": 1,
+      "url": "MX-NO.db.gz",
+      "sha256": "aaf1276a632e8e0b5a5aa857894fc19ea36b03028f8ea7a8de5fde54c1304d75",
+      "size": 24565,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "MX-SU",
+      "kind": "region",
+      "parent": "MX",
+      "version": "c015d522852b607d",
+      "schemaVersion": 1,
+      "url": "MX-SU.db.gz",
+      "sha256": "5b1ac6c6f3163fc1ffa86c05317ee1da58241f6ef2b2758aa57684f7766c9f47",
+      "size": 20972,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "PT",
+      "kind": "country",
+      "parent": "Csb-N",
+      "version": "f509d7b1dee0bd72",
+      "schemaVersion": 1,
+      "url": "PT.db.gz",
+      "sha256": "207687c40765cb7b225e42e3ce04e817fe6a5e133db5773e5e2bee9767e2000c",
+      "size": 24705,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "US",
+      "kind": "country",
+      "parent": "Cfa-N",
+      "version": "ad9646d492f7bd0c",
+      "schemaVersion": 1,
+      "url": "US.db.gz",
+      "sha256": "4801fd4683c2acda5e303433e5d0d8e232df5902f52fb4a094ee66c322033dbb",
+      "size": 25315,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "US-AK",
+      "kind": "region",
+      "parent": "US",
+      "version": "98b9aba8269ed45e",
+      "schemaVersion": 1,
+      "url": "US-AK.db.gz",
+      "sha256": "b7a5932e7241812234c233f47d6efc2e6979fe6d339e16d3d3deeeee1c18644a",
+      "size": 18472,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "US-CA",
+      "kind": "region",
+      "parent": "US",
+      "version": "83471b3263f4de33",
+      "schemaVersion": 1,
+      "url": "US-CA.db.gz",
+      "sha256": "ac117a8ea843485be6cf5b8dd05d802421a9a6234b385fcb8189e6de109eb6f1",
+      "size": 27003,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "US-HI",
+      "kind": "region",
+      "parent": "US",
+      "version": "7a470b56fc1e071b",
+      "schemaVersion": 1,
+      "url": "US-HI.db.gz",
+      "sha256": "eab02c5fce017e9d38859806de14bfada958f3984807aff1b480d156d7ae0b6e",
+      "size": 21104,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "US-MT",
+      "kind": "region",
+      "parent": "US",
+      "version": "b48200f22ed476a6",
+      "schemaVersion": 1,
+      "url": "US-MT.db.gz",
+      "sha256": "c94713f6b589578256c6994a8d47f756c7891319cbbec7e050cd0a5ee04a1047",
+      "size": 24460,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "US-MW",
+      "kind": "region",
+      "parent": "US",
+      "version": "01d3880bea2f88ed",
+      "schemaVersion": 1,
+      "url": "US-MW.db.gz",
+      "sha256": "c3c7d4dd4063e17047252bd8708b283be1fdd4999bb04db952a68abd20bec701",
+      "size": 22839,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "US-NE",
+      "kind": "region",
+      "parent": "US",
+      "version": "9667c2fd65792221",
+      "schemaVersion": 1,
+      "url": "US-NE.db.gz",
+      "sha256": "eca224a3e7dc8c7a2c52229308ae2d7af29bc011c0b6d9de37e1a2711ad28060",
+      "size": 22836,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "US-PNW",
+      "kind": "region",
+      "parent": "US",
+      "version": "2997ee28b932c6c2",
+      "schemaVersion": 1,
+      "url": "US-PNW.db.gz",
+      "sha256": "c0f204a88ee5447cdb0077f1749151d9b0ef72966d317b1c9ea96540ff89b9dc",
+      "size": 25011,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "US-SC",
+      "kind": "region",
+      "parent": "US",
+      "version": "da9d33918bcd092e",
+      "schemaVersion": 1,
+      "url": "US-SC.db.gz",
+      "sha256": "fe9ffbbc1146a15315cf7b0660e6bd89cc4a08bf6d4bb094cada6a89503e6708",
+      "size": 25320,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "US-SE",
+      "kind": "region",
+      "parent": "US",
+      "version": "635bb88b8169ed23",
+      "schemaVersion": 1,
+      "url": "US-SE.db.gz",
+      "sha256": "df877a5d1d2587b6777973300c14400b9a913445d65f0b4bc9bfe03d1cc91089",
+      "size": 25317,
+      "languages": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "US-SW",
+      "kind": "region",
+      "parent": "US",
+      "version": "0283e53f023b5c48",
+      "schemaVersion": 1,
+      "url": "US-SW.db.gz",
+      "sha256": "94b5a836af0566f1a1a5987f768ae1e70a664372b8ed950105051ee343206b69",
+      "size": 22408,
+      "languages": [
+        "es",
+        "en"
+      ]
+    }
+  ]
+}
