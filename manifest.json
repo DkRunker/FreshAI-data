@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T17:15:04.481859Z",
+  "generatedAt": "2026-12-26T09:39:32.749977Z",
   "packs": [
     {
       "id": "AR",
       "kind": "country",
       "parent": "Cfa-S",
-      "version": "b7458c7eda16eb77",
+      "version": "cc244fd6bd04ec1b",
       "schemaVersion": 3,
       "url": "AR.db.gz",
-      "sha256": "3efe34320701506a3994922d0411b652e4494b203235011537c6d864cf9364c4",
-      "size": 26472,
+      "sha256": "5020b086063520214ad2d0eefa843e692e3604b257c07d2fa597e73d746c4d85",
+      "size": 27608,
       "languages": [
         "es",
         "en"
@@ -20,11 +20,11 @@
       "id": "AR-CU",
       "kind": "region",
       "parent": "AR",
-      "version": "b32f5ab22787cbb0",
+      "version": "de15724f2faf41a0",
       "schemaVersion": 3,
       "url": "AR-CU.db.gz",
-      "sha256": "38731fcd495296cbf649786986a9f465d47ec7eb264bba8c7e2a24b9156e2136",
-      "size": 23874,
+      "sha256": "ba30ff22708fc19c6d5bfdca41cb976c4f4a9d6e063918dc8d1b189fe142e86a",
+      "size": 24979,
       "languages": [
         "es",
         "en"
@@ -34,11 +34,11 @@
       "id": "AR-NE",
       "kind": "region",
       "parent": "AR",
-      "version": "104659199701a338",
+      "version": "5e6ee06ae0c3e484",
       "schemaVersion": 3,
       "url": "AR-NE.db.gz",
-      "sha256": "bcafb33ec9634e2a18e88a9df8cdf57dd42b29bc7a54b6427a25d4682721e092",
-      "size": 26486,
+      "sha256": "bb1ccae3859388f18a3a7e98c27527860f9f516de7818aff2cfb57184d95c3ee",
+      "size": 27620,
       "languages": [
         "es",
         "en"
@@ -48,11 +48,11 @@
       "id": "AR-NO",
       "kind": "region",
       "parent": "AR",
-      "version": "9377ac4e72fa593e",
+      "version": "64dfa61880fb8843",
       "schemaVersion": 3,
       "url": "AR-NO.db.gz",
-      "sha256": "daa05f7066ac0abe84a1f1230b80f683f97eeab148af4b0bcbd6e0bd92c77158",
-      "size": 23885,
+      "sha256": "c67ec5192e7484753d601cf54e6b67643537999b97367375b315deda7b6f353e",
+      "size": 24994,
       "languages": [
         "es",
         "en"
@@ -62,11 +62,11 @@
       "id": "AR-PA",
       "kind": "region",
       "parent": "AR",
-      "version": "3a4401b72845bf1c",
+      "version": "ec51b3e41b942931",
       "schemaVersion": 3,
       "url": "AR-PA.db.gz",
-      "sha256": "fce33b008bf61ddfb66bf8490efb07e6850b0dd7ef3325ce3e6a154a878cafb0",
-      "size": 26488,
+      "sha256": "7dc00853cb56b3e49f3d4a74718c92928a98ce81b92da278de0cb0dbe0ec0c1d",
+      "size": 27622,
       "languages": [
         "es",
         "en"
@@ -76,11 +76,11 @@
       "id": "AR-PT",
       "kind": "region",
       "parent": "AR",
-      "version": "36a0096c881b94e3",
+      "version": "d4dbd1fa8cc692e5",
       "schemaVersion": 3,
       "url": "AR-PT.db.gz",
-      "sha256": "47fb42cebe9b9a3537f0032db71560dd7edafbefb754c2c94b0a2ff4c92be408",
-      "size": 23843,
+      "sha256": "8dc083ce329713c50867c60733260fde365a45ede7b4c267c0945e519900d258",
+      "size": 24941,
       "languages": [
         "es",
         "en"
@@ -90,11 +90,11 @@
       "id": "AU",
       "kind": "country",
       "parent": "Cfa-S",
-      "version": "b4b7840c46e37cf8",
+      "version": "4bbfc270ec73971a",
       "schemaVersion": 3,
       "url": "AU.db.gz",
-      "sha256": "9001b14a823d9b91a1e0efc63c3e07c5eba3002b3810c8212e198b881ff8567d",
-      "size": 26472,
+      "sha256": "90a675cacd09790216e8d82dc4a0a86a0771daae8c0fdf9222e4dbf4bd401428",
+      "size": 27609,
       "languages": [
         "es",
         "en"
@@ -104,11 +104,11 @@
       "id": "AU-ACT",
       "kind": "region",
       "parent": "AU",
-      "version": "ac309eda1a61688e",
+      "version": "5e3ffdd3d638e849",
       "schemaVersion": 3,
       "url": "AU-ACT.db.gz",
-      "sha256": "8f252333344123cbe128cacc028342a48c9186b554cf206599788d3347de0db8",
-      "size": 23426,
+      "sha256": "2abccae40ee01845650b23f250b8d113185cc2723c1c186822d4318afbac9676",
+      "size": 24544,
       "languages": [
         "es",
         "en"
@@ -118,11 +118,11 @@
       "id": "AU-NSW",
       "kind": "region",
       "parent": "AU",
-      "version": "bfafe7be4e0eda40",
+      "version": "249b07bf36e83996",
       "schemaVersion": 3,
       "url": "AU-NSW.db.gz",
-      "sha256": "a660460c7cd1dc7a5d7a2c1790d64bfaceb810123fdcf68a5236ddffebff3c63",
-      "size": 26499,
+      "sha256": "939d78abf8881c1ec4dde123dad0d21274312ea7db1c8ef2582de38555f77c17",
+      "size": 27641,
       "languages": [
         "es",
         "en"
@@ -132,11 +132,11 @@
       "id": "AU-NT",
       "kind": "region",
       "parent": "AU",
-      "version": "09933f8503e25d94",
+      "version": "8053dc591f294ad3",
       "schemaVersion": 3,
       "url": "AU-NT.db.gz",
-      "sha256": "a14e06da8e81068716b8325b1675d1cf85896b5c54436524e6fa68457c6489c7",
-      "size": 21059,
+      "sha256": "c30cacbc9cac01a46a1c3702bf10abbbfe0e93641e00a3afd660f7eabc365ba9",
+      "size": 22850,
       "languages": [
         "es",
         "en"
@@ -146,11 +146,11 @@
       "id": "AU-QLD",
       "kind": "region",
       "parent": "AU",
-      "version": "209d3b1b7124d89d",
+      "version": "8daabf5ea876448e",
       "schemaVersion": 3,
       "url": "AU-QLD.db.gz",
-      "sha256": "910016f3cb033e57739b03eef8b74eef6c4dfa3006b0840a47addd7ff0e1a59d",
-      "size": 26791,
+      "sha256": "2530d10f3a3f89004f8d471848898d3a1f4cfb0924c066c38a162f9da650ac73",
+      "size": 27935,
       "languages": [
         "es",
         "en"
@@ -160,11 +160,11 @@
       "id": "AU-SA",
       "kind": "region",
       "parent": "AU",
-      "version": "28205dacdf1aad71",
+      "version": "49ae346fd44f1668",
       "schemaVersion": 3,
       "url": "AU-SA.db.gz",
-      "sha256": "64f57cbebcc5315e6b07f2e737e88a30cd7392c3f50b10aa759d2936ea0364bf",
-      "size": 26615,
+      "sha256": "bf62eb66871a6a6e54dddcdbe3f3059e2e8456e706c762b42effa76b4251adcd",
+      "size": 27755,
       "languages": [
         "es",
         "en"
@@ -174,11 +174,11 @@
       "id": "AU-TAS",
       "kind": "region",
       "parent": "AU",
-      "version": "ea58304b012d91fe",
+      "version": "e952a2f124b382d1",
       "schemaVersion": 3,
       "url": "AU-TAS.db.gz",
-      "sha256": "d3f1c01df3bbf16b7c65ffd0e2951cf607c5a39f233ca028d8c37f045ca680cb",
-      "size": 23400,
+      "sha256": "19288ff814ed5aa955c12e8b44dd2721a8bff71cbb82c16c1828f0a4763f971b",
+      "size": 24522,
       "languages": [
         "es",
         "en"
@@ -188,11 +188,11 @@
       "id": "AU-VIC",
       "kind": "region",
       "parent": "AU",
-      "version": "a18ad083e79fbdad",
+      "version": "8ed2f8b995b04eca",
       "schemaVersion": 3,
       "url": "AU-VIC.db.gz",
-      "sha256": "879473c6ac97b8609e0af50028e7a02584341efc199410e02d91d4070b605c75",
-      "size": 23399,
+      "sha256": "fbd758fbf5021fea26b2e8329ffe91b4597b3db8266e7560ef2b42d8a01fee0a",
+      "size": 24522,
       "languages": [
         "es",
         "en"
@@ -202,11 +202,11 @@
       "id": "AU-WA",
       "kind": "region",
       "parent": "AU",
-      "version": "cbe436292ce173d6",
+      "version": "4df9c3006e7083e0",
       "schemaVersion": 3,
       "url": "AU-WA.db.gz",
-      "sha256": "23ee6233c1a1b23ef36e5945833f675a61bf8637c688fb224573a189e7e31a78",
-      "size": 26618,
+      "sha256": "2aa3f6ec3a8c586f03b43d8ac8e4eaa8e108966e64ea34f2d35a06b035a6bdfd",
+      "size": 27755,
       "languages": [
         "es",
         "en"
@@ -216,11 +216,11 @@
       "id": "Af-N",
       "kind": "climate",
       "parent": null,
-      "version": "9c0d18f77d73a91b",
+      "version": "b91d2bf68a38c729",
       "schemaVersion": 3,
       "url": "Af-N.db.gz",
-      "sha256": "faa773f6f23cad52ddfdf55975bad490d8ae7f37c7b965c8f51ed7a11736e58e",
-      "size": 17856,
+      "sha256": "0d0ab72a063f6d33fd8b11c1487dcd2c7f24fdc8bea6a7bba3bfef17920b3927",
+      "size": 21129,
       "languages": [
         "es",
         "en"
@@ -230,11 +230,11 @@
       "id": "Af-S",
       "kind": "climate",
       "parent": null,
-      "version": "750b1f2b722f15d3",
+      "version": "26d1787be0079edd",
       "schemaVersion": 3,
       "url": "Af-S.db.gz",
-      "sha256": "d466c930ca53bf8013ce6eeceb8585751dec3cf4c89651e1bf7c618f768c1c48",
-      "size": 17624,
+      "sha256": "fbbbbd306b58c0594d163fc55121bdb41db37053e1f4d8b5da457a3981f8af5f",
+      "size": 20895,
       "languages": [
         "es",
         "en"
@@ -244,11 +244,11 @@
       "id": "Aw-N",
       "kind": "climate",
       "parent": null,
-      "version": "c9dd21fc24fd07c0",
+      "version": "f5beae0ab9503909",
       "schemaVersion": 3,
       "url": "Aw-N.db.gz",
-      "sha256": "6197b46df849df2e8aa33521659c534ced12608709abc5d8a80c3f062206c0d1",
-      "size": 21559,
+      "sha256": "eaa66f3157037a022313579b51b1b853a5b851a99ce60990de87f535697bf458",
+      "size": 23327,
       "languages": [
         "es",
         "en"
@@ -258,11 +258,11 @@
       "id": "Aw-S",
       "kind": "climate",
       "parent": null,
-      "version": "90f2fdaf2d69f14e",
+      "version": "60cddd3063a2b610",
       "schemaVersion": 3,
       "url": "Aw-S.db.gz",
-      "sha256": "f36dd4d7802c48b652f00b0fa23488eee08842ce0327fa2a1a6d3938f75f924f",
-      "size": 21073,
+      "sha256": "2829ec80a8c05a62422084eef1da0af821c039899ca03d628008e0bfcb7c7b33",
+      "size": 22858,
       "languages": [
         "es",
         "en"
@@ -272,11 +272,11 @@
       "id": "BR",
       "kind": "country",
       "parent": "Aw-S",
-      "version": "6a0ad36c91a8c324",
+      "version": "279a0b3f420ef890",
       "schemaVersion": 3,
       "url": "BR.db.gz",
-      "sha256": "6532b307179cb49499f7b23b039ac72fc3299433f02c775aec59c51638c1f89b",
-      "size": 21039,
+      "sha256": "c0fe0485660537ce4bab791d2b80298313f234152fdd72104836c2995cae4096",
+      "size": 22829,
       "languages": [
         "es",
         "en"
@@ -286,11 +286,11 @@
       "id": "BR-CO",
       "kind": "region",
       "parent": "BR",
-      "version": "08fef6039bb309cd",
+      "version": "21cb2aac729eceb0",
       "schemaVersion": 3,
       "url": "BR-CO.db.gz",
-      "sha256": "a9e25eb0b9a1744377f65236d2a889426a4fe05262f1d6d90a6f4d1dfd5ce34e",
-      "size": 21051,
+      "sha256": "f65f88b64d1e03168ea27346fd609e222323c533d5c91f3e89d088031cb66876",
+      "size": 22839,
       "languages": [
         "es",
         "en"
@@ -300,11 +300,11 @@
       "id": "BR-N",
       "kind": "region",
       "parent": "BR",
-      "version": "f1029525db627311",
+      "version": "303596a692325146",
       "schemaVersion": 3,
       "url": "BR-N.db.gz",
-      "sha256": "12015695a26ce34796c48384cadf72a4516cf85b5a40781337600bbe7afdf097",
-      "size": 17585,
+      "sha256": "305ae5a2c319c2bc9b3d45803ed15a03c84867d324f9bc2388d05165c01c2f10",
+      "size": 20858,
       "languages": [
         "es",
         "en"
@@ -314,11 +314,11 @@
       "id": "BR-NE",
       "kind": "region",
       "parent": "BR",
-      "version": "0ba06c44200b27bf",
+      "version": "7e294f1922a1e883",
       "schemaVersion": 3,
       "url": "BR-NE.db.gz",
-      "sha256": "f752ba6cdb14ae23df76991ba278e9407a296007453139a325c560ad05de23ed",
-      "size": 21050,
+      "sha256": "f731c128da16a818d63bb9d797af36075f015089c89bb8b673d297c2f4b0d5e1",
+      "size": 22841,
       "languages": [
         "es",
         "en"
@@ -328,11 +328,11 @@
       "id": "BR-S",
       "kind": "region",
       "parent": "BR",
-      "version": "a9d8acb040cd2375",
+      "version": "031805fa3963f7dd",
       "schemaVersion": 3,
       "url": "BR-S.db.gz",
-      "sha256": "9949ac5d160d63e84b65c406c99ab0511839a5acbfc6727e2a28a98adbc0a6be",
-      "size": 27021,
+      "sha256": "f4847103e69146ff8a49f44c1be7c0375a9389dd0f9ad99ff8672f0d0d5266be",
+      "size": 28165,
       "languages": [
         "es",
         "en"
@@ -342,11 +342,11 @@
       "id": "BR-SE",
       "kind": "region",
       "parent": "BR",
-      "version": "4d2427f087752d59",
+      "version": "c06cc4f7b728f71a",
       "schemaVersion": 3,
       "url": "BR-SE.db.gz",
-      "sha256": "2f240b305c5e55b5d57256ba54d100fe805fea53d6e7f21b76b00b55f8d701b1",
-      "size": 26999,
+      "sha256": "21ca493d93282282a56f951a3a03a5c2c1866d38819f52a260ba34c6c18bea59",
+      "size": 28138,
       "languages": [
         "es",
         "en"
@@ -356,11 +356,11 @@
       "id": "BS-N",
       "kind": "climate",
       "parent": null,
-      "version": "60fb3dfc954f8027",
+      "version": "23130fec4232ded8",
       "schemaVersion": 3,
       "url": "BS-N.db.gz",
-      "sha256": "979fe7c6fe3735bd2bb06ffa4e1b400b2f229072aca02a545cee190e146c33b4",
-      "size": 24610,
+      "sha256": "e069b2529f84d2a31f82b67fee3b3f53600e8d407325837ff10cb407736cbe78",
+      "size": 25725,
       "languages": [
         "es",
         "en"
@@ -370,11 +370,11 @@
       "id": "BS-S",
       "kind": "climate",
       "parent": null,
-      "version": "d3e7f0628d2a29f6",
+      "version": "bbaf4c1950625d4b",
       "schemaVersion": 3,
       "url": "BS-S.db.gz",
-      "sha256": "e06c7d1253122560efdf89dc30107d55c05126b20647afe9a6c03cdf0de107d9",
-      "size": 23915,
+      "sha256": "30de5af75424503a7b4c08e99e879cc486fef06170454111474fd77572588479",
+      "size": 25019,
       "languages": [
         "es",
         "en"
@@ -384,11 +384,11 @@
       "id": "BW-N",
       "kind": "climate",
       "parent": null,
-      "version": "dacaf81b729ab131",
+      "version": "2d94887974c4b2bc",
       "schemaVersion": 3,
       "url": "BW-N.db.gz",
-      "sha256": "49bde213fd6bef6ed6e7371dcdb9076c9e2bf036535b17c7cbcf1a00a6636208",
-      "size": 22551,
+      "sha256": "e253003f04581326c605816cb393763e55b2d5ac205abf2301ae8c84ede2935b",
+      "size": 23661,
       "languages": [
         "es",
         "en"
@@ -398,11 +398,11 @@
       "id": "BW-S",
       "kind": "climate",
       "parent": null,
-      "version": "556ec6b498c5bc26",
+      "version": "d135105beada048a",
       "schemaVersion": 3,
       "url": "BW-S.db.gz",
-      "sha256": "ca3a9650d08a6bdd1d4834b2b9398a76352f21576fc1a0fd47d5818d67af7c1a",
-      "size": 22383,
+      "sha256": "35324efdbe73503fb558758b71cd230710f67429404dcb540031c2ddf975af9e",
+      "size": 23503,
       "languages": [
         "es",
         "en"
@@ -412,11 +412,11 @@
       "id": "CA",
       "kind": "country",
       "parent": "Dfb-N",
-      "version": "fb0e9a85f326e718",
+      "version": "ef03219b8f0f304c",
       "schemaVersion": 3,
       "url": "CA.db.gz",
-      "sha256": "6c4f5d099420f98e5354f41d90cdc4a5584e148e26014224d5f557508031831f",
-      "size": 22026,
+      "sha256": "27cf3ee84bb2b7707840adf842b9c41b619655a6e02e742ea550f0c1b7b6782e",
+      "size": 23323,
       "languages": [
         "es",
         "en"
@@ -426,11 +426,11 @@
       "id": "CA-AT",
       "kind": "region",
       "parent": "CA",
-      "version": "d8c75d8d79e3646d",
+      "version": "e4e143fcf4e810e5",
       "schemaVersion": 3,
       "url": "CA-AT.db.gz",
-      "sha256": "a5e4526de1bc3526ad70aa02c49492796a87c8e4bb86224dd8c4a0c5eff49e90",
-      "size": 22036,
+      "sha256": "a84481cad4101179063dc5694204f786d7c8e66fc2ca0f86d76442a097d4e424",
+      "size": 23337,
       "languages": [
         "es",
         "en"
@@ -440,11 +440,11 @@
       "id": "CA-BC",
       "kind": "region",
       "parent": "CA",
-      "version": "77391721984f8746",
+      "version": "13352b85e136ccdc",
       "schemaVersion": 3,
       "url": "CA-BC.db.gz",
-      "sha256": "4b577c49749aeef0b3bb6bb519e735536bdeb9bee39733f3c3785da1fe571376",
-      "size": 24205,
+      "sha256": "b50d274a4b42c3cdd95b77d63952db8c0a2420da85d36c490a106ff9f217e8a7",
+      "size": 25335,
       "languages": [
         "es",
         "en"
@@ -454,11 +454,11 @@
       "id": "CA-CE",
       "kind": "region",
       "parent": "CA",
-      "version": "4843c07a1a08c4b2",
+      "version": "9065cf61550e82e7",
       "schemaVersion": 3,
       "url": "CA-CE.db.gz",
-      "sha256": "f749833f2b39c9cb8196f2d4151b9b79f4af6d137d1f68eec0315d24d067468f",
-      "size": 22033,
+      "sha256": "a9b37001f693f31c3c7ab5f58f39dad0a3b7305546c36d4637fddcb793944e75",
+      "size": 23333,
       "languages": [
         "es",
         "en"
@@ -468,11 +468,11 @@
       "id": "CA-NO",
       "kind": "region",
       "parent": "CA",
-      "version": "cd5deb1cf9eb525c",
+      "version": "1e33b6fbf9e1cd9b",
       "schemaVersion": 3,
       "url": "CA-NO.db.gz",
-      "sha256": "f887065338f090b09bf97dd46607f8dca882e7c5097c6a3118c4b02e71cecc06",
-      "size": 18680,
+      "sha256": "160e3923ca8658d826c31f058a0d1f5e83208353482c354ff8447e426e5c35c3",
+      "size": 21087,
       "languages": [
         "es",
         "en"
@@ -482,11 +482,11 @@
       "id": "CA-PR",
       "kind": "region",
       "parent": "CA",
-      "version": "5e01426a92c33b7d",
+      "version": "8b40c71f4fe9e92b",
       "schemaVersion": 3,
       "url": "CA-PR.db.gz",
-      "sha256": "8853c50ec53373c76eacdc6e2c50b357dea1aaf1d16b385495ed97186d6925bd",
-      "size": 22028,
+      "sha256": "bc5cded1e98236ed59c2fb67731ab359d3985d4510f4131108efd3d9eeed9181",
+      "size": 23329,
       "languages": [
         "es",
         "en"
@@ -496,11 +496,11 @@
       "id": "CN",
       "kind": "country",
       "parent": "Cfa-N",
-      "version": "6eba9f62943d751a",
+      "version": "ec3f3b66662551ae",
       "schemaVersion": 3,
       "url": "CN.db.gz",
-      "sha256": "31ce1deea3812b8001281b756f739e7ef84de6804756728977d2d708bfeafbee",
-      "size": 27293,
+      "sha256": "d075a277869e89100c0e5ccfffa39403ef1e6c018ef5ba41fc00d56cad7967a1",
+      "size": 28436,
       "languages": [
         "es",
         "en"
@@ -510,11 +510,11 @@
       "id": "CN-E",
       "kind": "region",
       "parent": "CN",
-      "version": "1cc6cb767d8f71aa",
+      "version": "8bdf91019876be24",
       "schemaVersion": 3,
       "url": "CN-E.db.gz",
-      "sha256": "b70d7701ba6839d2e03508bc06dccc2c320a775cde435d45870ab30b7ca1ebc3",
-      "size": 27307,
+      "sha256": "5688e4935d7cfbc565f9f904807748cea50311823163574db40adedf6f60f914",
+      "size": 28447,
       "languages": [
         "es",
         "en"
@@ -524,11 +524,11 @@
       "id": "CN-N",
       "kind": "region",
       "parent": "CN",
-      "version": "f296887131f18913",
+      "version": "04dc1f33d88928fe",
       "schemaVersion": 3,
       "url": "CN-N.db.gz",
-      "sha256": "e68fd0620c8193aab42ad59b6a27e032400d7f9178495746567a0b32ee5ffeeb",
-      "size": 23377,
+      "sha256": "4723a0bcd6425493a6aa7ff69f6f3b52a416f7110b3f448521fcb3acd4f177bd",
+      "size": 24489,
       "languages": [
         "es",
         "en"
@@ -538,11 +538,11 @@
       "id": "CN-NE",
       "kind": "region",
       "parent": "CN",
-      "version": "e9b130c07c32c51e",
+      "version": "6a829fa0c450a870",
       "schemaVersion": 3,
       "url": "CN-NE.db.gz",
-      "sha256": "abb35cfbe9ec06a059176da40f9abae1ca5bb04f2aa23a5460bbb8c525922ac1",
-      "size": 22260,
+      "sha256": "84ee08eebed42f64da079982bad47680f0a07b705e3df2d70c1d24240ede81b1",
+      "size": 23546,
       "languages": [
         "es",
         "en"
@@ -552,11 +552,11 @@
       "id": "CN-NW",
       "kind": "region",
       "parent": "CN",
-      "version": "f6d33fda0dd69103",
+      "version": "9dbdcdf8dc7b768b",
       "schemaVersion": 3,
       "url": "CN-NW.db.gz",
-      "sha256": "b6346d71843638282df651331b6920a1fbaf405c2fb7a07adc1df767aaecc52a",
-      "size": 24785,
+      "sha256": "928a65a0874ecd0a642204e81ae80ac02ebbba8a7ba605efce24dc3b817a69d8",
+      "size": 25908,
       "languages": [
         "es",
         "en"
@@ -566,11 +566,11 @@
       "id": "CN-SC",
       "kind": "region",
       "parent": "CN",
-      "version": "a6ae884cf6a1ff57",
+      "version": "1ee0227ebd3729c0",
       "schemaVersion": 3,
       "url": "CN-SC.db.gz",
-      "sha256": "44fd25bd282a10a4f0b8a6603fa01f33bda54fe79a1191d45363b70e931a24b2",
-      "size": 27454,
+      "sha256": "51d77ba61c43328afb3e73af38a0e40674904b3f454e20d1863dbbe88dd27767",
+      "size": 28596,
       "languages": [
         "es",
         "en"
@@ -580,11 +580,11 @@
       "id": "CN-SW",
       "kind": "region",
       "parent": "CN",
-      "version": "9b65552aaa48571a",
+      "version": "90d3f46e0ec44012",
       "schemaVersion": 3,
       "url": "CN-SW.db.gz",
-      "sha256": "06e4a5cd3bdca21bd2bb4d946d79ae4d40617e163d47f87013c89fad035394a2",
-      "size": 27317,
+      "sha256": "85a4ccef78df667920abc85a49c54333eb4a1f713736d26c65a0cbbe62aee505",
+      "size": 28456,
       "languages": [
         "es",
         "en"
@@ -594,11 +594,11 @@
       "id": "CO",
       "kind": "country",
       "parent": "Aw-N",
-      "version": "77c5c0d89455dd2d",
+      "version": "04c7fe8d6a4a233d",
       "schemaVersion": 3,
       "url": "CO.db.gz",
-      "sha256": "6e967d451b9a62f29ea98e8fbf6de74ff0d3080866a1dd9d810a50ae932406bd",
-      "size": 21524,
+      "sha256": "970d86c9465be55e78c22a3bee9a3c871e1059c43f1f5f82b713656fe1351c6e",
+      "size": 23293,
       "languages": [
         "es",
         "en"
@@ -608,11 +608,11 @@
       "id": "CO-AN",
       "kind": "region",
       "parent": "CO",
-      "version": "c0e5f986ba02d157",
+      "version": "7234e34430520fc2",
       "schemaVersion": 3,
       "url": "CO-AN.db.gz",
-      "sha256": "6a9f9b9ca6f7d82bf216dac93bdab4a8d0c3389ff286c22f074015cb9d38948a",
-      "size": 18083,
+      "sha256": "f1bab938e42c26da5249375412dcbd00d4284473095fc40334ae89dc20c866b1",
+      "size": 21329,
       "languages": [
         "es",
         "en"
@@ -622,11 +622,11 @@
       "id": "CO-LL",
       "kind": "region",
       "parent": "CO",
-      "version": "42d7ee608eb428f4",
+      "version": "eac27c2e3f939800",
       "schemaVersion": 3,
       "url": "CO-LL.db.gz",
-      "sha256": "34ccc4fc04842fde9c4dfa818f56ad9e752e05591a3a6a5ecf0861ffd0f6ea7f",
-      "size": 21536,
+      "sha256": "ef024fbda0cb81f78328f8f4b829273ce0fa0329731eda5a38d40f8319e88e23",
+      "size": 23308,
       "languages": [
         "es",
         "en"
@@ -636,11 +636,11 @@
       "id": "Cfa-N",
       "kind": "climate",
       "parent": null,
-      "version": "064ab45f454e5542",
+      "version": "a02a936ecdfd3f03",
       "schemaVersion": 3,
       "url": "Cfa-N.db.gz",
-      "sha256": "13a89e086835f60346f9af2ccf1b8fb3172321fe09141da04b54fd9fdde3f46a",
-      "size": 27345,
+      "sha256": "86ecc0fa4408e010638008e23689ef7b401b4f1f1e2382da762703a128e0fdf9",
+      "size": 28480,
       "languages": [
         "es",
         "en"
@@ -650,11 +650,11 @@
       "id": "Cfa-S",
       "kind": "climate",
       "parent": null,
-      "version": "a9bef0e13eb0086b",
+      "version": "ebfee3758c4dc961",
       "schemaVersion": 3,
       "url": "Cfa-S.db.gz",
-      "sha256": "4c28124f40a1e3df409a90b88a0edc33180e250ac901bf30fee1c494e5e45637",
-      "size": 26513,
+      "sha256": "f726d2474661983e879b7bff1858c7e0fcb71eb35284ac3f7d03a8e23a05c45f",
+      "size": 27648,
       "languages": [
         "es",
         "en"
@@ -664,11 +664,11 @@
       "id": "Cfb-N",
       "kind": "climate",
       "parent": null,
-      "version": "a5a747b0dea18641",
+      "version": "e9fc006d32ec9105",
       "schemaVersion": 3,
       "url": "Cfb-N.db.gz",
-      "sha256": "fd51da7af850c23dd49188b708b970a9d13ecbb29159dcb4a60b42e3751697e7",
-      "size": 24215,
+      "sha256": "6dcd7bb2636cbc3262d1dd251551ed165b7847125b88208013fb4b57a95c2582",
+      "size": 25342,
       "languages": [
         "es",
         "en"
@@ -678,11 +678,11 @@
       "id": "Cfb-S",
       "kind": "climate",
       "parent": null,
-      "version": "66d26a54a6b554e5",
+      "version": "f44e9a521be4983c",
       "schemaVersion": 3,
       "url": "Cfb-S.db.gz",
-      "sha256": "41027c3fcf51852764dc0ccaccdf22433f76d705cfa34616fca12cbe1d274708",
-      "size": 23422,
+      "sha256": "37b7f4cf70cd6044603c4999d5e478dbe59699d4b40de479114157dec185fba0",
+      "size": 24538,
       "languages": [
         "es",
         "en"
@@ -692,11 +692,11 @@
       "id": "Csa-N",
       "kind": "climate",
       "parent": null,
-      "version": "ce30bd675cf37481",
+      "version": "b90c5c1cebb161a5",
       "schemaVersion": 3,
       "url": "Csa-N.db.gz",
-      "sha256": "267c40027c172c06ecee14d23278742ca350a42f1757597e057dedea11e21911",
-      "size": 27358,
+      "sha256": "a06cf5de72acea67c5f5a4a91710535908c72edac86662e6a2ea6eb7211926df",
+      "size": 28502,
       "languages": [
         "es",
         "en"
@@ -706,11 +706,11 @@
       "id": "Csa-S",
       "kind": "climate",
       "parent": null,
-      "version": "06483cc587bc3c57",
+      "version": "76abe02f7f4451fe",
       "schemaVersion": 3,
       "url": "Csa-S.db.gz",
-      "sha256": "f895daab012135f015beadcfc5891aba623d476a281abbb8e52cc0f2e06f7d2f",
-      "size": 26649,
+      "sha256": "d8e4f255f6fbebb2bd71ea63f43a8b076fe9cf2fdfc2c06562a1b3a95264d865",
+      "size": 27785,
       "languages": [
         "es",
         "en"
@@ -720,11 +720,11 @@
       "id": "Csb-N",
       "kind": "climate",
       "parent": null,
-      "version": "4604ec4294def4ec",
+      "version": "0e0c6e103e637987",
       "schemaVersion": 3,
       "url": "Csb-N.db.gz",
-      "sha256": "c1391e8f17c8d99fdd4bd3aeabf69e6abadfa5788d1503a0777ef6381f19db41",
-      "size": 26764,
+      "sha256": "d2d0a20d74fcea130e201b6aae08efd99d3cff8c52cdec8d671047e190f68a97",
+      "size": 27900,
       "languages": [
         "es",
         "en"
@@ -734,11 +734,11 @@
       "id": "Csb-S",
       "kind": "climate",
       "parent": null,
-      "version": "c78ae09285abc700",
+      "version": "97afdc32de4150d2",
       "schemaVersion": 3,
       "url": "Csb-S.db.gz",
-      "sha256": "2958326e8599c1faa4f137f947a6ee143cae1334c1412936d94e4adcf60c6251",
-      "size": 26389,
+      "sha256": "36a6ec10271b4369c88ac892943046b7c83bd0a939a30abd63e7ade5f7ac2881",
+      "size": 27527,
       "languages": [
         "es",
         "en"
@@ -748,11 +748,11 @@
       "id": "DE",
       "kind": "country",
       "parent": "Cfb-N",
-      "version": "7b133045fa18681f",
+      "version": "cb2cbf1f10d5be7a",
       "schemaVersion": 3,
       "url": "DE.db.gz",
-      "sha256": "26ac175ecb5a0c26badd3113c89c295e023e4393d48bc6397249f63b421045ff",
-      "size": 24191,
+      "sha256": "1b9a9ec5ee0c496e0737fc549d522f5ec0f7caece12201d766f9f9ff4c10d428",
+      "size": 25320,
       "languages": [
         "es",
         "en"
@@ -762,11 +762,11 @@
       "id": "Dfa-N",
       "kind": "climate",
       "parent": null,
-      "version": "0e0de1d1a0e6fc0a",
+      "version": "753c2129c60da5b6",
       "schemaVersion": 3,
       "url": "Dfa-N.db.gz",
-      "sha256": "cafa7177b4ff0c24cedeac6d599431152d88c95ef7a5357c08f2b6bdce3b5d95",
-      "size": 23417,
+      "sha256": "71e3129045ce4ace2a3019c4ffe2c9776e633b4c20597b5a2e287ee11eed46da",
+      "size": 24528,
       "languages": [
         "es",
         "en"
@@ -776,11 +776,11 @@
       "id": "Dfa-S",
       "kind": "climate",
       "parent": null,
-      "version": "f0f71becd902cc3b",
+      "version": "c55385f0fdde01d4",
       "schemaVersion": 3,
       "url": "Dfa-S.db.gz",
-      "sha256": "b73da90f3d14b0dfa17b6bf5ae9d139b60a7eb469785962e43546b060192a7a4",
-      "size": 22743,
+      "sha256": "979ae6891e2446be22f71ddfb608aea431641ffd0b562046ab1b291fd3e9cc71",
+      "size": 23862,
       "languages": [
         "es",
         "en"
@@ -790,11 +790,11 @@
       "id": "Dfb-N",
       "kind": "climate",
       "parent": null,
-      "version": "ee0bcb69cdf5127a",
+      "version": "973f27c7b5d8ac08",
       "schemaVersion": 3,
       "url": "Dfb-N.db.gz",
-      "sha256": "7479b0a1a2364d0e7a9bde0c8ea4d222be537f48fa05b644fe0516038e274c7e",
-      "size": 22065,
+      "sha256": "cde2c85636e9c91e84db6101b5d33429b9e92a3cacfb895cedec7f3fd2e27dc9",
+      "size": 23366,
       "languages": [
         "es",
         "en"
@@ -804,11 +804,11 @@
       "id": "Dfb-S",
       "kind": "climate",
       "parent": null,
-      "version": "df841a8dd18ff014",
+      "version": "1d0424050bda2a9f",
       "schemaVersion": 3,
       "url": "Dfb-S.db.gz",
-      "sha256": "3f488143fb8116512376f115941be027f004f2ebce9d1f0a1e4bb967c48d465c",
-      "size": 21574,
+      "sha256": "71bc922ff915212a83916868bc74d1f6122597738c4db5bb3813c1f904f12eec",
+      "size": 22911,
       "languages": [
         "es",
         "en"
@@ -818,11 +818,11 @@
       "id": "Dfc-N",
       "kind": "climate",
       "parent": null,
-      "version": "5d7c955b070ac225",
+      "version": "0f126da2f281cea2",
       "schemaVersion": 3,
       "url": "Dfc-N.db.gz",
-      "sha256": "0c2429cc090d8f55561b7762029fb89e99700f450ce99f022103336445eee815",
-      "size": 18624,
+      "sha256": "68e2829f4b3daffdd0f5744cf94eab5585064d25e4d2aa7a6cb730cdfc2a5a5c",
+      "size": 21029,
       "languages": [
         "es",
         "en"
@@ -832,11 +832,11 @@
       "id": "Dfc-S",
       "kind": "climate",
       "parent": null,
-      "version": "29ad5f8b570f8984",
+      "version": "b30c296ce9c27e6d",
       "schemaVersion": 3,
       "url": "Dfc-S.db.gz",
-      "sha256": "cda5ec096a11f24a8fa4b65c3e09c8a34cc596b07775c715fd238f82a6c0d4b8",
-      "size": 18415,
+      "sha256": "db27414451446a7ccd50a498fb96b51184cf818d812e71f5c392506f6d97089e",
+      "size": 20815,
       "languages": [
         "es",
         "en"
@@ -846,11 +846,11 @@
       "id": "ES",
       "kind": "country",
       "parent": "Csa-N",
-      "version": "c66152a89728cf55",
+      "version": "ad31642f0b8aa5ea",
       "schemaVersion": 3,
       "url": "ES.db.gz",
-      "sha256": "3c5cb5e0fe55c0e34b2869bab64fe86314940f98c96f275c31259d5817f276e4",
-      "size": 39183,
+      "sha256": "af0bcd1563b21b449897763e94a448382007bc2a5a31dafc236eba49f9ca38e1",
+      "size": 40323,
       "languages": [
         "es",
         "en"
@@ -860,11 +860,11 @@
       "id": "ES-AN",
       "kind": "region",
       "parent": "ES",
-      "version": "57b9d231e27259c8",
+      "version": "6c70ab9f1d5776d5",
       "schemaVersion": 3,
       "url": "ES-AN.db.gz",
-      "sha256": "b3dda675b4cde8f7997344d9780bb6eeaedfb8ae242b8df5ae2c0742a6f31e14",
-      "size": 40303,
+      "sha256": "2deefb20f4789dd0342ed46c87a62f4909bdb3ad1fd6df08b7cf15b32fe4c3fc",
+      "size": 41442,
       "languages": [
         "es",
         "en"
@@ -874,11 +874,11 @@
       "id": "ES-AR",
       "kind": "region",
       "parent": "ES",
-      "version": "fac66fe7350d8255",
+      "version": "b71e2032c7fffede",
       "schemaVersion": 3,
       "url": "ES-AR.db.gz",
-      "sha256": "bd5dce4ab2b1c8f7c4ed16c460e0f3169718980d674e873d3465bed600239578",
-      "size": 40495,
+      "sha256": "355190d63d73e7ad576fc2cac41b192fd06fdc8d1e6a4e3afead67fc2c1e7175",
+      "size": 41554,
       "languages": [
         "es",
         "en"
@@ -888,11 +888,11 @@
       "id": "ES-AS",
       "kind": "region",
       "parent": "ES",
-      "version": "57486e05f4c4c968",
+      "version": "154d31cf11d8da09",
       "schemaVersion": 3,
       "url": "ES-AS.db.gz",
-      "sha256": "483ce20c9062279a2fd53ffa7e3ad1c60cbb74e07823ac932892721a2445d274",
-      "size": 39994,
+      "sha256": "8fad640e69549a2b47e7f81db0b4c20e5408cdef5de255b000a4ae24843205f3",
+      "size": 41144,
       "languages": [
         "es",
         "en"
@@ -902,11 +902,11 @@
       "id": "ES-CB",
       "kind": "region",
       "parent": "ES",
-      "version": "ef18fb9ae9846198",
+      "version": "ede35543e912e5af",
       "schemaVersion": 3,
       "url": "ES-CB.db.gz",
-      "sha256": "59a92a8b7c98b43abbdbb540b77e93653318ec9a688076f2765b3a1cbb2992c6",
-      "size": 39903,
+      "sha256": "b4b9986909f0b98fa6a31a5e6445e806cfb50b00c81c13d5b90b77b69c7f31db",
+      "size": 40949,
       "languages": [
         "es",
         "en"
@@ -916,11 +916,11 @@
       "id": "ES-CE",
       "kind": "region",
       "parent": "ES",
-      "version": "eb16b86c707af864",
+      "version": "adb64a93f4d9f6e3",
       "schemaVersion": 3,
       "url": "ES-CE.db.gz",
-      "sha256": "1571cfeca5ac880ae60a1f54840b0d077df2559c3f54d6993bb6c0ead4f5e2a3",
-      "size": 39081,
+      "sha256": "58210c1d48a7ff8600bfb981a421960450d35ebd6ea8692cb04e4f4a2e96d76d",
+      "size": 40042,
       "languages": [
         "es",
         "en"
@@ -930,11 +930,11 @@
       "id": "ES-CL",
       "kind": "region",
       "parent": "ES",
-      "version": "f713d88e88876ea1",
+      "version": "9081dc80329d75d5",
       "schemaVersion": 3,
       "url": "ES-CL.db.gz",
-      "sha256": "839b04834ee38ef7dd7a1cdf7428d6236b242e0478bab17750adbe1ece07ae47",
-      "size": 40543,
+      "sha256": "db01624f9e4f95a81fa56a1ea4c8975f3360dffd31e2a8dbba4cf6c1724fabdf",
+      "size": 41653,
       "languages": [
         "es",
         "en"
@@ -944,11 +944,11 @@
       "id": "ES-CM",
       "kind": "region",
       "parent": "ES",
-      "version": "9e8f8db928d0e954",
+      "version": "3083d2f9de41f7cd",
       "schemaVersion": 3,
       "url": "ES-CM.db.gz",
-      "sha256": "ed94fca668c8459cf47040f672f21b7d13cb302062133764204f3360370078f4",
-      "size": 40596,
+      "sha256": "0b23f531a3e11252e9bdc304bbdda7472f1e9ecde153f685eb47883e2239e757",
+      "size": 41749,
       "languages": [
         "es",
         "en"
@@ -958,11 +958,11 @@
       "id": "ES-CN",
       "kind": "region",
       "parent": "ES",
-      "version": "1bb4ba0e3185fac5",
+      "version": "7f037f9b4d40c644",
       "schemaVersion": 3,
       "url": "ES-CN.db.gz",
-      "sha256": "b066398fc9eb1bbe74be33e8381ad373f28b3948e130771ae3a6dde5d4bb6726",
-      "size": 39318,
+      "sha256": "777c1d183b98c93d45d2d9f2440d218488099eb0421382fa312ec47d921ba1b5",
+      "size": 40661,
       "languages": [
         "es",
         "en"
@@ -972,11 +972,11 @@
       "id": "ES-CT",
       "kind": "region",
       "parent": "ES",
-      "version": "8d0f517576e1d88a",
+      "version": "5c1aee4b83648b61",
       "schemaVersion": 3,
       "url": "ES-CT.db.gz",
-      "sha256": "58840de77a7dd2edf7c6397cbedb7de77a7e6790c9fa63c328a39d9cfa30d66e",
-      "size": 39998,
+      "sha256": "4cd1bfb754a57822fab1357d17a7ce92d8fe0c95b83ce70f445e1c686f543e01",
+      "size": 41162,
       "languages": [
         "es",
         "en"
@@ -986,11 +986,11 @@
       "id": "ES-EX",
       "kind": "region",
       "parent": "ES",
-      "version": "db9b883eac2fa488",
+      "version": "7ce70e8e6e26e111",
       "schemaVersion": 3,
       "url": "ES-EX.db.gz",
-      "sha256": "90d4e2c122b4d4bfbe13036112db09043d942e53eeaf00eed1a1687e3068e5fc",
-      "size": 39735,
+      "sha256": "42c34c40b455c0e2b2e81c5bb56f04bd3673de47029379e765997dabd6792f1d",
+      "size": 40997,
       "languages": [
         "es",
         "en"
@@ -1000,11 +1000,11 @@
       "id": "ES-GA",
       "kind": "region",
       "parent": "ES",
-      "version": "8f8019c35a0cfd74",
+      "version": "aae251ae606b36c3",
       "schemaVersion": 3,
       "url": "ES-GA.db.gz",
-      "sha256": "b040b339e76d7ea805aef6932af22504cb314cfc16e1c631ac36fe9e4975d75e",
-      "size": 40287,
+      "sha256": "b5fcc9cb5688b58db359c100757cec1b9e2fbc3a1d4d3321bde61772fd2a1fca",
+      "size": 41310,
       "languages": [
         "es",
         "en"
@@ -1014,11 +1014,11 @@
       "id": "ES-IB",
       "kind": "region",
       "parent": "ES",
-      "version": "bec2ebe1c05633c1",
+      "version": "091db55270e6291f",
       "schemaVersion": 3,
       "url": "ES-IB.db.gz",
-      "sha256": "0c6657d816bbbeb7910935b257c2c571707f2592317d5590667f6c0a709ab160",
-      "size": 39531,
+      "sha256": "742bf7277cc0f07a21a1fcfa4756d618cfdb99d3624e8b2f14e3756a1aa256dd",
+      "size": 40664,
       "languages": [
         "es",
         "en"
@@ -1028,11 +1028,11 @@
       "id": "ES-MC",
       "kind": "region",
       "parent": "ES",
-      "version": "4556203e150f96f5",
+      "version": "7b58c7c1b1be9667",
       "schemaVersion": 3,
       "url": "ES-MC.db.gz",
-      "sha256": "c8879eb9d152d2b6bf9c3c37c7706e569d107b407d101e817e1a8575f8690f03",
-      "size": 40045,
+      "sha256": "48b514e61acf77abbc59cda26a2c8ad3693d53136650593c56a8af26720ef520",
+      "size": 41145,
       "languages": [
         "es",
         "en"
@@ -1042,11 +1042,11 @@
       "id": "ES-MD",
       "kind": "region",
       "parent": "ES",
-      "version": "e1c557a24102908a",
+      "version": "2176b78a870dddcf",
       "schemaVersion": 3,
       "url": "ES-MD.db.gz",
-      "sha256": "4a79f5bd269b2a6af65581d858f07112a10bf66a3f65b79278f0b0568257163e",
-      "size": 39602,
+      "sha256": "eabd1451057b676e77ee0c540239739129cd056af543d38edba2edbf8018d121",
+      "size": 40952,
       "languages": [
         "es",
         "en"
@@ -1056,11 +1056,11 @@
       "id": "ES-ML",
       "kind": "region",
       "parent": "ES",
-      "version": "06ffa81c68f20568",
+      "version": "0d372c59281d0bdd",
       "schemaVersion": 3,
       "url": "ES-ML.db.gz",
-      "sha256": "a542db5ac9646752c9b3df8486bc7b2e8b3181a568d673dcb5906354536b1523",
-      "size": 39083,
+      "sha256": "89e63033bab9034d1291ad3a44167fddcdde2bceb3ca1ec3e29e0625cf1dd377",
+      "size": 40065,
       "languages": [
         "es",
         "en"
@@ -1070,11 +1070,11 @@
       "id": "ES-NC",
       "kind": "region",
       "parent": "ES",
-      "version": "ed58bf8a3c1160cc",
+      "version": "8f02e7f3eb853828",
       "schemaVersion": 3,
       "url": "ES-NC.db.gz",
-      "sha256": "187b76ed829fbe846a0d8229a0806d8879b67deec2fcbbbf648d523b8fbc04b3",
-      "size": 42751,
+      "sha256": "fb090bd951b5fb03fa654ad770222d4765457606d84f8ce56e80130ef3117754",
+      "size": 43925,
       "languages": [
         "es",
         "en"
@@ -1084,11 +1084,11 @@
       "id": "ES-PV",
       "kind": "region",
       "parent": "ES",
-      "version": "f2e6d98d77ddad9c",
+      "version": "cf4cb1e2dc40cf76",
       "schemaVersion": 3,
       "url": "ES-PV.db.gz",
-      "sha256": "ea4760e25f3eef6bc9397f752762ed6d67c5e677ee9bd0cfca0f63fed4a960c6",
-      "size": 40771,
+      "sha256": "e5b81d4dd0a751fbf85fd6e8834a98d168afc7e1f904148a5923ea522ecbf91a",
+      "size": 41788,
       "languages": [
         "es",
         "en"
@@ -1098,11 +1098,11 @@
       "id": "ES-RI",
       "kind": "region",
       "parent": "ES",
-      "version": "4c67a83c76b03ab7",
+      "version": "82040595250962ce",
       "schemaVersion": 3,
       "url": "ES-RI.db.gz",
-      "sha256": "7a988179abf4047c5a36e1b97c20b1bf99b35af24b40bfbc1f8d0c57edad520e",
-      "size": 40671,
+      "sha256": "a382614e06efc57012926f81fc53f6bbd2454fd0a5985ddaebae798845ea136e",
+      "size": 41758,
       "languages": [
         "es",
         "en"
@@ -1112,11 +1112,11 @@
       "id": "ES-VC",
       "kind": "region",
       "parent": "ES",
-      "version": "035800455d76ee3e",
+      "version": "195b45d4157763ae",
       "schemaVersion": 3,
       "url": "ES-VC.db.gz",
-      "sha256": "b3f77d3ad7c1cd83aedb45aad44d277963e5e092025ff4993ddd2ecf9938f925",
-      "size": 40158,
+      "sha256": "cb90903bff88f520c820ae81529771fffa29f782ae0fb5d41d42fc6b2d247d16",
+      "size": 41191,
       "languages": [
         "es",
         "en"
@@ -1126,11 +1126,11 @@
       "id": "ET-N",
       "kind": "climate",
       "parent": null,
-      "version": "fd0546e17a530dd5",
+      "version": "0d920399ab882f7b",
       "schemaVersion": 3,
       "url": "ET-N.db.gz",
-      "sha256": "007cc7a1af911aea973b7f22de8c3933700396dec1f4918b65fa997e25f9e2ed",
-      "size": 17719,
+      "sha256": "e25c06e61530d85490b14c42b304ca20c4c8ffa7bcc72a42116d69a3decaaa94",
+      "size": 20328,
       "languages": [
         "es",
         "en"
@@ -1140,11 +1140,11 @@
       "id": "ET-S",
       "kind": "climate",
       "parent": null,
-      "version": "47fe55f3c4ee55fb",
+      "version": "948a7e9eab8b7c7a",
       "schemaVersion": 3,
       "url": "ET-S.db.gz",
-      "sha256": "2e7c9e8e807554a76d804783fa5436d44495f5261ba72b7193e1aaf790aaec2f",
-      "size": 17718,
+      "sha256": "9db9586f1e18ecba94bdbc057be0f934612783320964d6dd49d8d3e81e2e7511",
+      "size": 20327,
       "languages": [
         "es",
         "en"
@@ -1154,11 +1154,11 @@
       "id": "FR",
       "kind": "country",
       "parent": "Cfb-N",
-      "version": "2d37aedfe0a82448",
+      "version": "e849c6e1dd907171",
       "schemaVersion": 3,
       "url": "FR.db.gz",
-      "sha256": "4fc42804d1d0720f0db9ab9d7d34405396370fb121a2756f628f9704e24d30e7",
-      "size": 24383,
+      "sha256": "0edc4700422c6c32a547cd23dbbf259dcce419cdbf0cff454be7336496c82efb",
+      "size": 25509,
       "languages": [
         "es",
         "en"
@@ -1168,11 +1168,11 @@
       "id": "FR-N",
       "kind": "region",
       "parent": "FR",
-      "version": "a72d8c37f2da690d",
+      "version": "8f3b99ae624e5915",
       "schemaVersion": 3,
       "url": "FR-N.db.gz",
-      "sha256": "05a93d3028450f6d53b0aba8eed311d07254ffa1f0328718cfbcbdd6ed4113e7",
-      "size": 24404,
+      "sha256": "0c3c3e44bcec6c744c32d45c3fc78db7d09e6087705b4c354350fb008b3d1e8a",
+      "size": 25530,
       "languages": [
         "es",
         "en"
@@ -1182,11 +1182,11 @@
       "id": "FR-SE",
       "kind": "region",
       "parent": "FR",
-      "version": "7fe7a699bdb004ff",
+      "version": "1fd78e944ddd4ea1",
       "schemaVersion": 3,
       "url": "FR-SE.db.gz",
-      "sha256": "145af255aff39128bb6598373bff071be93058274df5523092433f8aa486cb88",
-      "size": 29079,
+      "sha256": "5480021d616d71a5229feea48da0272bec0045d7f7ecf2b0394175989efb74e0",
+      "size": 30269,
       "languages": [
         "es",
         "en"
@@ -1196,11 +1196,11 @@
       "id": "GB",
       "kind": "country",
       "parent": "Cfb-N",
-      "version": "3de8cfe5c3baee37",
+      "version": "159c9d75ed11e0b4",
       "schemaVersion": 3,
       "url": "GB.db.gz",
-      "sha256": "5e19bb8607a9ad816ddeaf963e4d24a20beb4e3172123cdde5dbc09841530ce5",
-      "size": 24202,
+      "sha256": "553ce8ecb7e29adea51da335047b49474ed678e259cd0b2846137924e6167e54",
+      "size": 25336,
       "languages": [
         "es",
         "en"
@@ -1210,11 +1210,11 @@
       "id": "GR",
       "kind": "country",
       "parent": "Csa-N",
-      "version": "7c5f45df7b055cbe",
+      "version": "fd33ddcc520f4fb7",
       "schemaVersion": 3,
       "url": "GR.db.gz",
-      "sha256": "51107f10b9551c3fbfb19386caef58a778f72ce721cd2b0cf017b359919d1891",
-      "size": 27302,
+      "sha256": "67d29d15d516f5af7b66d921a64af80f8e486a471f1d2cf07223dfad24d2b3fe",
+      "size": 28455,
       "languages": [
         "es",
         "en"
@@ -1224,11 +1224,11 @@
       "id": "IT",
       "kind": "country",
       "parent": "Cfa-N",
-      "version": "0827ba57213a685c",
+      "version": "4d228586841688b0",
       "schemaVersion": 3,
       "url": "IT.db.gz",
-      "sha256": "e584845dffc64693404beca9991037fc7f6f61a1e7aa6c87316b42f3ff1f3378",
-      "size": 27739,
+      "sha256": "e9baded887f67b9a3be5cc23b72c9ec83179c837cbdef45697f965693dbf67f9",
+      "size": 28875,
       "languages": [
         "es",
         "en"
@@ -1238,11 +1238,11 @@
       "id": "IT-N",
       "kind": "region",
       "parent": "IT",
-      "version": "813599f31e3da3d9",
+      "version": "64151c4c07528c9f",
       "schemaVersion": 3,
       "url": "IT-N.db.gz",
-      "sha256": "8d5c0cfdd7ef0de11634ee4186decd237c4879c187506ca25ec82ea79cee6412",
-      "size": 27755,
+      "sha256": "709ac4e81fddd17a69b9061f05cfa563295569352b2313af2dac05a406cc24fb",
+      "size": 28892,
       "languages": [
         "es",
         "en"
@@ -1252,11 +1252,11 @@
       "id": "IT-S",
       "kind": "region",
       "parent": "IT",
-      "version": "d13d9fefdc33f4b4",
+      "version": "deecf5ec667bb86e",
       "schemaVersion": 3,
       "url": "IT-S.db.gz",
-      "sha256": "7f0b50c619e8fb547becd28e6e89c7cc06748ca6c1db2332e11de41551ef5260",
-      "size": 27499,
+      "sha256": "400d4c47851944a26a6a2f525f407e6d8bbded24c115d528fac8f2de154e3768",
+      "size": 28637,
       "languages": [
         "es",
         "en"
@@ -1266,11 +1266,11 @@
       "id": "JP",
       "kind": "country",
       "parent": "Cfa-N",
-      "version": "fd2b1716908fbfbc",
+      "version": "cd5dd5ffb0bec584",
       "schemaVersion": 3,
       "url": "JP.db.gz",
-      "sha256": "bb1275f4090190bbf7671c5ffb1f9e72e033dc9803327a599c1cbc22df3ba641",
-      "size": 27495,
+      "sha256": "115deea232364e07da037d7557fd0dad664d2dd4a9e5c2e18d9c9f34cbee9a20",
+      "size": 28633,
       "languages": [
         "es",
         "en"
@@ -1280,11 +1280,11 @@
       "id": "JP-HK",
       "kind": "region",
       "parent": "JP",
-      "version": "39f17dc369d7e674",
+      "version": "9a604ec0b0e0d253",
       "schemaVersion": 3,
       "url": "JP-HK.db.gz",
-      "sha256": "ef8643e1f50c99b630235cdced5553bf7b3138e4c24af400e9109d5cf4237f42",
-      "size": 22887,
+      "sha256": "2196dbe7f2e04916886f8aeaa215b4e689cdfe1d468bc2dc6f7af12f8b7b4e73",
+      "size": 24181,
       "languages": [
         "es",
         "en"
@@ -1294,11 +1294,11 @@
       "id": "JP-HO",
       "kind": "region",
       "parent": "JP",
-      "version": "7623eae87eed62e3",
+      "version": "22cd010199cd460e",
       "schemaVersion": 3,
       "url": "JP-HO.db.gz",
-      "sha256": "44e16587832c7dc20366a8f62347cec457d4b78d53f3e28af4031dfb08ff216e",
-      "size": 27529,
+      "sha256": "2a54ea4884c880c3a2bcb13e0da969efd4d0c4b8e05190479448dd26917f4866",
+      "size": 28674,
       "languages": [
         "es",
         "en"
@@ -1308,11 +1308,11 @@
       "id": "KR",
       "kind": "country",
       "parent": "Dfa-N",
-      "version": "f5f8a88598ccb0fb",
+      "version": "26319edfeff7e679",
       "schemaVersion": 3,
       "url": "KR.db.gz",
-      "sha256": "cba3b94354d8cd95a9f856e922989bd687fa7582b749ea4f842427f112ce3af9",
-      "size": 24032,
+      "sha256": "f9d828358c3afff88c9e928a7b16c1d8dc642f0f0a989fc3c1131947f77618bf",
+      "size": 25148,
       "languages": [
         "es",
         "en"
@@ -1322,11 +1322,11 @@
       "id": "MX",
       "kind": "country",
       "parent": "Cfb-N",
-      "version": "76e38c9b98773c2e",
+      "version": "c3b32f996cebfb1f",
       "schemaVersion": 3,
       "url": "MX.db.gz",
-      "sha256": "224b8e220020fc8a4da074d4ad1eeb34180d23e2b2ced5d2d2c72eaf3797798d",
-      "size": 26146,
+      "sha256": "e936411d16a25de327412e8a8bd8f5418b2e4adc632e752b8a8eac0f0b81315d",
+      "size": 27324,
       "languages": [
         "es",
         "en"
@@ -1336,11 +1336,11 @@
       "id": "MX-CE",
       "kind": "region",
       "parent": "MX",
-      "version": "95efc65e4597d8c5",
+      "version": "5232c11e18f31fd8",
       "schemaVersion": 3,
       "url": "MX-CE.db.gz",
-      "sha256": "3a7afcae6b6436e97f8a759ba6e347cf2591f251da16ca1b86e139d73fd91fa0",
-      "size": 26136,
+      "sha256": "32879d13f05f3088dac171c953fb71990c57a3fd95d91db5d236be4d5448aa73",
+      "size": 27316,
       "languages": [
         "es",
         "en"
@@ -1350,11 +1350,11 @@
       "id": "MX-NO",
       "kind": "region",
       "parent": "MX",
-      "version": "329dfbcd714cc841",
+      "version": "2800f3e348603644",
       "schemaVersion": 3,
       "url": "MX-NO.db.gz",
-      "sha256": "3b65d3b1380053c2f67735e50c67e03066692b146c55cd1c1a3d9a6ae55c12c9",
-      "size": 24999,
+      "sha256": "c76f32fa038b86b58ac30a98c722c1e128e1f68a02ed0a07f25a1d0ff6e0dd7e",
+      "size": 26104,
       "languages": [
         "es",
         "en"
@@ -1364,11 +1364,11 @@
       "id": "MX-SU",
       "kind": "region",
       "parent": "MX",
-      "version": "8f3a717f11a4b640",
+      "version": "85daf9cd57f3a40b",
       "schemaVersion": 3,
       "url": "MX-SU.db.gz",
-      "sha256": "832c84938f4f0d22d15282d795232b3da349be2c1043dd694c0ea7d9544c28bd",
-      "size": 21546,
+      "sha256": "b2a9b3e3921a655a65d74d9aa9275135acaef7b147db8acaf7433273968776af",
+      "size": 23314,
       "languages": [
         "es",
         "en"
@@ -1378,11 +1378,11 @@
       "id": "PT",
       "kind": "country",
       "parent": "Csb-N",
-      "version": "90df37cb45325285",
+      "version": "bf7a385a6f1c16ab",
       "schemaVersion": 3,
       "url": "PT.db.gz",
-      "sha256": "916c1a24ac484fb6c2915ffb2555365dc1c1ea06ce46ea96f3a391ad3407e123",
-      "size": 26711,
+      "sha256": "f09fa5ec715cd951df53dec35b9d7972536c402a37084c6cb039c997503a5904",
+      "size": 27842,
       "languages": [
         "es",
         "en"
@@ -1392,11 +1392,11 @@
       "id": "US",
       "kind": "country",
       "parent": "Cfa-N",
-      "version": "1f5bd38f5720dc81",
+      "version": "da82bcdc455caa3e",
       "schemaVersion": 3,
       "url": "US.db.gz",
-      "sha256": "162e14c11debbb40995c4366bcb0eef56eaf77feeb26c27dac8d174e3fa96955",
-      "size": 27550,
+      "sha256": "f0405e35fe938c0e3c2b0c7125a5001e3d5af69de3b41a2aa000dd34e8e71e22",
+      "size": 28688,
       "languages": [
         "es",
         "en"
@@ -1406,11 +1406,11 @@
       "id": "US-AK",
       "kind": "region",
       "parent": "US",
-      "version": "bfd7d9e9ee50394b",
+      "version": "ee6b69e2a15a4f8c",
       "schemaVersion": 3,
       "url": "US-AK.db.gz",
-      "sha256": "d26339c907307cd1589d3c3dddd046fd61113bf03083e015b8554132a278e08d",
-      "size": 18873,
+      "sha256": "e9dc1a816882b8610a93464ae8c9b87ac35c1080e6db5c48548b3f0a60863b73",
+      "size": 21213,
       "languages": [
         "es",
         "en"
@@ -1420,11 +1420,11 @@
       "id": "US-CA",
       "kind": "region",
       "parent": "US",
-      "version": "386efb2c8bac1e4d",
+      "version": "eefcc3e793b8feb9",
       "schemaVersion": 3,
       "url": "US-CA.db.gz",
-      "sha256": "af7a7ed4277158344989b05dc334da7db9932d9047b0a409a03e43e12f90213c",
-      "size": 29332,
+      "sha256": "4e1a7bf18801ff9eaf5af417c2ef28acca63797fb8a42cc8458ebcfaf2be0293",
+      "size": 30520,
       "languages": [
         "es",
         "en"
@@ -1434,11 +1434,11 @@
       "id": "US-HI",
       "kind": "region",
       "parent": "US",
-      "version": "94dfb2b8bfc2f498",
+      "version": "5e66d8fdd42f25a9",
       "schemaVersion": 3,
       "url": "US-HI.db.gz",
-      "sha256": "8c50ce22f5edb3897fe2e39f78ee6aad19e7b9bbe42700f9f11ecdf845d02c3d",
-      "size": 21698,
+      "sha256": "703bec4c1db2000f4949fb34970d95009f8fc50521389f21bbf05022968ac514",
+      "size": 23449,
       "languages": [
         "es",
         "en"
@@ -1448,11 +1448,11 @@
       "id": "US-MT",
       "kind": "region",
       "parent": "US",
-      "version": "8b427e6df3ffe079",
+      "version": "6df215db9c491873",
       "schemaVersion": 3,
       "url": "US-MT.db.gz",
-      "sha256": "5742778bd9cc031ff7ec91f7e4ccd10a9fbf54188467abccf5526503909c4861",
-      "size": 25045,
+      "sha256": "dd934385f0451b58d076424b1d03fe2418e0289b64f78c51c4ccdc31fb0e6de9",
+      "size": 26166,
       "languages": [
         "es",
         "en"
@@ -1462,11 +1462,11 @@
       "id": "US-MW",
       "kind": "region",
       "parent": "US",
-      "version": "f9be26d7abd1eacc",
+      "version": "237485bd6e71e951",
       "schemaVersion": 3,
       "url": "US-MW.db.gz",
-      "sha256": "3f6ad6b94c7bd4654df9d0c16189a7a929f1a9a9e2f985bff99bb84d3b8785bd",
-      "size": 23384,
+      "sha256": "58edfefe057a2f660ed8d2b7fb9c0430270297b0ffa42443db1d51bb13f986f2",
+      "size": 24500,
       "languages": [
         "es",
         "en"
@@ -1476,11 +1476,11 @@
       "id": "US-NE",
       "kind": "region",
       "parent": "US",
-      "version": "2995fc6cca785a4a",
+      "version": "8019810871e850fc",
       "schemaVersion": 3,
       "url": "US-NE.db.gz",
-      "sha256": "f03e780b4d07aa8dabcf842a1cb24f8d69a07611ff01f1cf469e40d4f55b0e04",
-      "size": 23384,
+      "sha256": "6ed13e08232c97acfe8f35e3ba38fdc8507fcd54ae6878599ce7727b9e2cb8c6",
+      "size": 24499,
       "languages": [
         "es",
         "en"
@@ -1490,11 +1490,11 @@
       "id": "US-PNW",
       "kind": "region",
       "parent": "US",
-      "version": "4fa2ef8aeb0173ee",
+      "version": "270a29050c98f6ab",
       "schemaVersion": 3,
       "url": "US-PNW.db.gz",
-      "sha256": "6fc550f72fdfaef9ae5a55ca2621b918c234d24bea8fead89bc6b062d577d71a",
-      "size": 27258,
+      "sha256": "57d2cafbccf1eae701228103e5ab0e6bb1a5c0cb5bdedd89683596bb8cdbfafe",
+      "size": 28393,
       "languages": [
         "es",
         "en"
@@ -1504,11 +1504,11 @@
       "id": "US-SC",
       "kind": "region",
       "parent": "US",
-      "version": "d18f2ce888bb6f15",
+      "version": "24b4849a16f0474e",
       "schemaVersion": 3,
       "url": "US-SC.db.gz",
-      "sha256": "9078786b1ba4be9d7b9b4949d5d0209d504ccec0ef8020c2f0ca954c8e72d12e",
-      "size": 27555,
+      "sha256": "c4fd422881ff19b87145f90a2b6458143affe20d82ca30f793d5252ab2cc1b98",
+      "size": 28691,
       "languages": [
         "es",
         "en"
@@ -1518,11 +1518,11 @@
       "id": "US-SE",
       "kind": "region",
       "parent": "US",
-      "version": "cf312575203260de",
+      "version": "0a76ac80a79d8c9b",
       "schemaVersion": 3,
       "url": "US-SE.db.gz",
-      "sha256": "4cdd92dddab2b595c57006deba1abba8c8a1b90fa478f90c27e2dba941d8e841",
-      "size": 27551,
+      "sha256": "9d670a29db443d86ccd5fb2bd6eb0785fdece81c194f57a90559c61e35b79396",
+      "size": 28688,
       "languages": [
         "es",
         "en"
@@ -1532,11 +1532,11 @@
       "id": "US-SW",
       "kind": "region",
       "parent": "US",
-      "version": "1d524670c5021e71",
+      "version": "5c575d346fb42595",
       "schemaVersion": 3,
       "url": "US-SW.db.gz",
-      "sha256": "a272e8846d9b0536d4bcc4751b8466f150765b29ea3f8f3bbc9c4a535764841a",
-      "size": 22960,
+      "sha256": "c5b91c3cbc211212877479a1ecbc040a17478a47a5c2465f0daa918840338394",
+      "size": 24080,
       "languages": [
         "es",
         "en"
